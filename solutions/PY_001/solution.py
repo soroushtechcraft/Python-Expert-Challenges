@@ -33,8 +33,13 @@ class AgingPriorityQueue(Generic[T]):
     def __init__(self, *, maxsize: int, aging_interval: float = 1.0) -> None:
         if isinstance(maxsize, bool) or not isinstance(maxsize, int) or maxsize <= 0:
             raise ValueError("maxsize must be a positive integer")
-        if not math.isfinite(aging_interval) or aging_interval <= 0:
-            raise ValueError("aging_interval must be finite and positive")
+        if (
+            isinstance(aging_interval, bool)
+            or not isinstance(aging_interval, (int, float))
+            or not math.isfinite(aging_interval)
+            or aging_interval <= 0
+        ):
+            raise ValueError("aging_interval must be a finite positive number")
 
         self._maxsize = maxsize
         self._aging_interval = float(aging_interval)
@@ -54,6 +59,8 @@ class AgingPriorityQueue(Generic[T]):
     async def put(self, item: T, *, priority: int = 0) -> None:
         if isinstance(priority, bool) or not isinstance(priority, int):
             raise TypeError("priority must be an integer")
+        if not 0 <= priority <= 100:
+            raise ValueError("priority must be between 0 and 100")
 
         async with self._condition:
             await self._condition.wait_for(
