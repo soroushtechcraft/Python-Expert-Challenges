@@ -11,3 +11,4 @@ For each challenge:
 6. Record trade-offs and limitations.
 
 Progress counts only challenges that have actually been published with their implementation and tests.
+ <a href="https://github.com/soroushtechcraft/Python-Expert-Challenges/blob/main/docs/learning-guide.fa.md">راهنمای فارسی</a>
