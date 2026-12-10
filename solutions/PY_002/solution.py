@@ -96,6 +96,7 @@ class SingleFlightTTLCache(Generic[K, V]):
             raise
 
         with self._lock:
+            self._purge_expired_locked()
             self._values[key] = _CachedValue(
                 value=value,
                 expires_at=self._clock() + self._ttl,
