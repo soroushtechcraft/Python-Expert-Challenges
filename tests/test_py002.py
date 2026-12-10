@@ -37,8 +37,8 @@ def test_lru_eviction_removes_least_recently_used_key():
     cache.get_or_load("b", lambda: 2)
     assert cache.get_or_load("a", lambda: 10) == 1
     cache.get_or_load("c", lambda: 3)
-    assert cache.get_or_load("b", lambda: 20) == 20
     assert cache.get_or_load("a", lambda: 10) == 1
+    assert cache.get_or_load("b", lambda: 20) == 20
 
 
 def test_concurrent_requests_share_one_loader_call():
@@ -108,9 +108,11 @@ def test_expired_entries_are_removed_before_lru_eviction():
     cache = SingleFlightTTLCache[str, str](
         maxsize=2, ttl=10, clock=lambda: now[0]
     )
-    cache.get_or_load("older-but-live", lambda: "keep")
+    cache.get_or_load("older-expiring", lambda: "expire")
     now[0] = 4.0
-    cache.get_or_load("newer-but-expired", lambda: "expire")
+    cache.get_or_load("newer-live", lambda: "keep")
+    now[0] = 5.0
+    assert cache.get_or_load("older-expiring", lambda: "wrong") == "expire"
     now[0] = 10.5
     cache.get_or_load("new", lambda: "new-value")
-    assert cache.get_or_load("older-but-live", lambda: "lost") == "keep"
+    assert cache.get_or_load("newer-live", lambda: "lost") == "keep"
