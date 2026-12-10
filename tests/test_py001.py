@@ -96,5 +96,9 @@ def test_constructor_and_priority_validation():
         AgingPriorityQueue(maxsize=1, aging_interval=0)
     with pytest.raises(ValueError):
         AgingPriorityQueue(maxsize=1, aging_interval=float("nan"))
+    with pytest.raises(ValueError):
+        AgingPriorityQueue(maxsize=1, aging_interval=True)
+    with pytest.raises(ValueError):
+        asyncio.run(AgingPriorityQueue(maxsize=1).put("x", priority=101))
     with pytest.raises(TypeError):
         asyncio.run(AgingPriorityQueue(maxsize=1).put("x", priority=1.5))
