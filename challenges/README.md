@@ -10,7 +10,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 | 04 | Algorithms & Advanced Data Structures | 20 | 0 |
 | 05 | Concurrency, Threading & Multiprocessing | 20 | 0 |
 | 06 | Asyncio & Event-Driven Programming | 20 | 1 |
-| 07 | Memory Management & Performance | 20 | 0 |
+| 07 | Memory Management & Performance | 20 | 1 |
 | 08 | Design Patterns & Software Architecture | 20 | 0 |
 | 09 | Networking & Socket Programming | 20 | 0 |
 | 10 | APIs, Distributed Systems & Microservices | 20 | 0 |
@@ -23,3 +23,4 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 ## Published challenges
 
 - [PY-001 — Bounded Async Priority Queue with Starvation Resistance](06-asyncio/PY-001.md)
+- [PY-002 — Thread-Safe TTL Cache with Single-Flight Loading](07-memory-performance/PY-002.md)
