@@ -1,13 +1,29 @@
-# Python Expert Challenges
+# Python Expert Challenges | SoroushTechCraft
 
-A rigorous collection of **300 advanced-to-research-level Python challenges** by SoroushTechCraft.
+An engineering-focused Python curriculum targeting **300 Advanced-to-Research challenges**. The goal is not code copying: each challenge teaches students to analyze constraints, define invariants, compare designs, implement correctly, and validate behavior with tests.
 
 **Languages:** [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
 
+## How to study this repository
+
+Start with the [comprehensive Persian learning guide](docs/learning-guide.fa.md). For every challenge:
+
+1. Read the problem and constraints; restate the expected contract.
+2. Identify prerequisites, assumptions, and invariants.
+3. Compare alternative approaches before reading the reference code.
+4. Study the implementation and explain each important design choice.
+5. Run the tests and add at least two tests of your own.
+6. Review complexity and operational limitations.
+
+Instructors can initially share only the problem statement, then use the reference solution for code review. The reference is a design to understand and critique, not code to copy blindly.
+
+## Publication status
+
+**2 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
+
 ## Curriculum
 
-15 domains × 20 challenges = **300 challenges**:
-
+15 domains × 20 planned challenges:
 1. Python Internals
 2. OOP, Metaclasses & Descriptors
 3. Functional Programming & Decorators
@@ -26,21 +42,43 @@ A rigorous collection of **300 advanced-to-research-level Python challenges** by
 
 ## Difficulty
 
-Advanced, Expert, Master and Research. Beginner exercises are intentionally excluded. The planned distribution per domain is 5 Advanced, 7 Expert, 5 Master and 3 Research challenges.
+- **Advanced:** advanced concepts under explicit constraints.
+- **Expert:** invariants, failure handling, concurrency, or resource management.
+- **Master:** system-level design and explicit trade-off analysis.
+- **Research:** open-ended or experimental work with reproducible methodology.
 
-## Required format
+Beginner exercises are excluded. Planned distribution per domain: 5 Advanced, 7 Expert, 5 Master, 3 Research.
 
-Every challenge includes a problem statement, analysis and prerequisites, alternative approaches with trade-offs, a complete reference implementation, automated tests, edge cases, complexity analysis and operational limitations.
+## What every challenge teaches
 
-## Run tests
+A precise problem statement; prerequisites and invariants; alternative designs with trade-offs; a complete reference implementation; automated tests; time/space complexity; operational limitations.
 
-Python 3.11+ is recommended.
+## Published challenges
+
+- [PY-001 — Bounded Async Priority Queue with Starvation Resistance](challenges/06-asyncio/PY-001.md): [solution](solutions/PY_001/solution.py) · [tests](tests/test_py001.py)
+- [PY-002 — Thread-Safe TTL Cache with Single-Flight Loading](challenges/07-memory-performance/PY-002.md): [solution](solutions/PY_002/solution.py) · [tests](tests/test_py002.py)
+
+Detailed teaching walkthroughs are available on the challenge pages and in the [Persian learning guide](docs/learning-guide.fa.md).
+
+## Development setup
+
+Python 3.11+:
 
 ```bash
+python -m venv .venv
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+# Linux/macOS: source .venv/bin/activate
 python -m pip install -e ".[dev]"
-python -m pytest
+python -m pytest -v
+ruff check .
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [solution guidelines](docs/solution-guidelines.md), and the [learning roadmap](docs/learning-roadmap.md).
+pytest runs tests; pytest-asyncio supports coroutine tests; Ruff checks style and selected static issues; GitHub Actions runs configured checks across supported Python versions.
 
-MIT License. See [LICENSE](LICENSE).
+## Engineering principles
+
+Correctness before optimization. Define invariants before coding. Test failure paths, not only happy paths. Passing tests cover specific scenarios, not every possible production condition. Read and state limitations explicitly.
+
+See [difficulty levels](docs/difficulty-levels.md), [solution guidelines](docs/solution-guidelines.md), [learning roadmap](docs/learning-roadmap.md), and [contributing](CONTRIBUTING.md).
+
+MIT License.
