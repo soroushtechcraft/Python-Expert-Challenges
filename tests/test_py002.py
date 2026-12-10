@@ -101,3 +101,16 @@ def test_invalid_configuration():
         SingleFlightTTLCache(maxsize=0, ttl=1)
     with pytest.raises(ValueError):
         SingleFlightTTLCache(maxsize=1, ttl=float("inf"))
+
+
+def test_expired_entries_are_removed_before_lru_eviction():
+    now = [0.0]
+    cache = SingleFlightTTLCache[str, str](
+        maxsize=2, ttl=10, clock=lambda: now[0]
+    )
+    cache.get_or_load("older-but-live", lambda: "keep")
+    now[0] = 4.0
+    cache.get_or_load("newer-but-expired", lambda: "expire")
+    now[0] = 10.5
+    cache.get_or_load("new", lambda: "new-value")
+    assert cache.get_or_load("older-but-live", lambda: "lost") == "keep"
