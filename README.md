@@ -19,7 +19,7 @@ Instructors can initially share only the problem statement, then use the referen
 
 ## Publication status
 
-**7 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
+**8 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
 
 ## Curriculum
 
@@ -98,3 +98,6 @@ MIT License.
 
 ### PY-007 — Bounded-Memory Streaming JSON Lines Decoder
 [English](challenges/14-data-science/PY-007.en.md) · [فارسی](challenges/14-data-science/PY-007.fa.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [code](solutions/PY_007/solution.py) · [tests](tests/test_py007.py)
+
+### PY-008 — Bounded-Memory Length-Prefixed Binary Frame Decoder
+[English](challenges/09-networking/PY-008.en.md) · [فارسی](challenges/09-networking/PY-008.fa.md) · [Русский](challenges/09-networking/PY-008.ru.md) · [code](solutions/PY_008/solution.py) · [tests](tests/test_py008.py)

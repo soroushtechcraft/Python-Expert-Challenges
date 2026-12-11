@@ -19,7 +19,7 @@
 
 ## Статус публикации
 
-**Опубликованы 7 из 300 запланированных задач.** Фактическое состояние указано в [каталоге задач](challenges/README.md). Задача считается опубликованной только при наличии условия, реализации и тестов.
+**Опубликованы 8 из 300 запланированных задач.** Фактическое состояние указано в [каталоге задач](challenges/README.md). Задача считается опубликованной только при наличии условия, реализации и тестов.
 
 ## Учебная программа
 
@@ -98,3 +98,6 @@ pytest запускает тесты; pytest-asyncio поддерживает co
 
 ### PY-007 — Bounded-Memory Streaming JSON Lines Decoder
 [Русский](challenges/14-data-science/PY-007.ru.md) · [English](challenges/14-data-science/PY-007.en.md) · [فارسی](challenges/14-data-science/PY-007.fa.md) · [код](solutions/PY_007/solution.py) · [тесты](tests/test_py007.py)
+
+### PY-008 — Bounded-Memory Length-Prefixed Binary Frame Decoder
+[Русский](challenges/09-networking/PY-008.ru.md) · [English](challenges/09-networking/PY-008.en.md) · [فارسی](challenges/09-networking/PY-008.fa.md) · [код](solutions/PY_008/solution.py) · [тесты](tests/test_py008.py)

@@ -18,7 +18,7 @@
 
 ## وضعیت انتشار
 
-**۷ تمرین از ۳۰۰ تمرین هدف‌گذاری‌شده منتشر شده‌اند.** تعداد واقعی را در [فهرست تمرین‌ها](challenges/README.md) بررسی کنید. فقط تمرین دارای صورت مسئله، پیاده‌سازی و تست منتشرشده شمرده می‌شود.
+**۸ تمرین از ۳۰۰ تمرین هدف‌گذاری‌شده منتشر شده‌اند.** تعداد واقعی را در [فهرست تمرین‌ها](challenges/README.md) بررسی کنید. فقط تمرین دارای صورت مسئله، پیاده‌سازی و تست منتشرشده شمرده می‌شود.
 
 ## نقشهٔ آموزشی
 
@@ -126,3 +126,6 @@ ruff check .
 
 ### PY-007 — Decoder جریانی JSON Lines با حافظهٔ محدود
 [فارسی](challenges/14-data-science/PY-007.fa.md) · [English](challenges/14-data-science/PY-007.en.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [کد](solutions/PY_007/solution.py) · [تست](tests/test_py007.py)
+
+### PY-008 — Decoder جریانی فریم‌های باینری با طول پیشوندی
+[فارسی](challenges/09-networking/PY-008.fa.md) · [English](challenges/09-networking/PY-008.en.md) · [Русский](challenges/09-networking/PY-008.ru.md) · [کد](solutions/PY_008/solution.py) · [تست](tests/test_py008.py)

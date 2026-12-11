@@ -12,7 +12,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 | 06 | Asyncio & Event-Driven Programming | 20 | 1 |
 | 07 | Memory Management & Performance | 20 | 1 |
 | 08 | Design Patterns & Software Architecture | 20 | 0 |
-| 09 | Networking & Socket Programming | 20 | 0 |
+| 09 | Networking & Socket Programming | 20 | 1 |
 | 10 | APIs, Distributed Systems & Microservices | 20 | 0 |
 | 11 | Database Engineering & Optimization | 20 | 0 |
 | 12 | Security Engineering & Secure Coding | 20 | 0 |
@@ -29,3 +29,4 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 - [PY-005 — Pure Exponential Retry Schedule with Bounded Jitter](03-functional/PY-005.en.md) — Advanced · [FA](03-functional/PY-005.fa.md) · [RU](03-functional/PY-005.ru.md)
 - [PY-006 — Linearizable One-Shot Result Cell](05-concurrency/PY-006.en.md) — Advanced · [FA](05-concurrency/PY-006.fa.md) · [RU](05-concurrency/PY-006.ru.md)
 - [PY-007 — Bounded-Memory Streaming JSON Lines Decoder](14-data-science/PY-007.en.md) — Advanced · [FA](14-data-science/PY-007.fa.md) · [RU](14-data-science/PY-007.ru.md)
+- [PY-008 — Bounded-Memory Length-Prefixed Binary Frame Decoder](09-networking/PY-008.en.md) — Advanced · [FA](09-networking/PY-008.fa.md) · [RU](09-networking/PY-008.ru.md)
