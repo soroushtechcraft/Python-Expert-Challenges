@@ -110,3 +110,19 @@ ruff check .
 - [راهنمای مشارکت](CONTRIBUTING.md)
 
 مجوز پروژه MIT است؛ جزئیات در [LICENSE](LICENSE).
+
+
+### PY-003 — Descriptor اعتبارسنج با پیش‌فرض مستقل
+[فارسی](challenges/01-python-internals/PY-003.fa.md) · [English](challenges/01-python-internals/PY-003.en.md) · [Русский](challenges/01-python-internals/PY-003.ru.md) · [کد](solutions/PY_003/solution.py) · [تست](tests/test_py003.py)
+
+### PY-004 — مرتب‌سازی توپولوژیک پایدار
+[فارسی](challenges/04-algorithms/PY-004.fa.md) · [English](challenges/04-algorithms/PY-004.en.md) · [Русский](challenges/04-algorithms/PY-004.ru.md) · [کد](solutions/PY_004/solution.py) · [تست](tests/test_py004.py)
+
+### PY-005 — زمان‌بندی Retry نمایی خالص با Jitter
+[فارسی](challenges/03-functional/PY-005.fa.md) · [English](challenges/03-functional/PY-005.en.md) · [Русский](challenges/03-functional/PY-005.ru.md) · [کد](solutions/PY_005/solution.py) · [تست](tests/test_py005.py)
+
+### PY-006 — سلول نتیجهٔ یک‌بارانتشار هم‌زمان
+[فارسی](challenges/05-concurrency/PY-006.fa.md) · [English](challenges/05-concurrency/PY-006.en.md) · [Русский](challenges/05-concurrency/PY-006.ru.md) · [کد](solutions/PY_006/solution.py) · [تست](tests/test_py006.py)
+
+### PY-007 — Decoder جریانی JSON Lines با حافظهٔ محدود
+[فارسی](challenges/14-data-science/PY-007.fa.md) · [English](challenges/14-data-science/PY-007.en.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [کد](solutions/PY_007/solution.py) · [تست](tests/test_py007.py)
