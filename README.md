@@ -1,29 +1,32 @@
 # Python Expert Challenges | SoroushTechCraft
 
-An engineering-focused Python curriculum targeting **300 Advanced-to-Research challenges**. The goal is not code copying: each challenge teaches students to analyze constraints, define invariants, compare designs, implement correctly, and validate behavior with tests.
+This repository is a growing collection of demanding Python exercises. The plan is to build a 300-challenge curriculum, from Advanced work to research-oriented problems. Each published exercise comes with a clear contract, a reference implementation, and tests that let you check the important cases yourself.
+
+The point is to understand the engineering decisions behind the code—not just to make the tests pass.
 
 **Languages:** [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
 
-## How to study this repository
+## Getting started
 
-Start with the [comprehensive Persian learning guide](docs/learning-guide.fa.md). For every challenge:
+If you are new to the repository, begin with the [Persian learning guide](docs/learning-guide.fa.md). For each challenge, try this sequence:
 
-1. Read the problem and constraints; restate the expected contract.
-2. Identify prerequisites, assumptions, and invariants.
-3. Compare alternative approaches before reading the reference code.
-4. Study the implementation and explain each important design choice.
-5. Run the tests and add at least two tests of your own.
-6. Review complexity and operational limitations.
+1. Read the requirements and write down what the function or component must guarantee.
+2. Identify assumptions, edge cases, and invariants before opening the solution.
+3. Sketch at least one alternative design and consider where it would fail.
+4. Implement your own version, then compare it with the reference.
+5. Run the tests and add cases that reflect questions you still have.
+6. Check the complexity and the limitations that matter outside a test environment.
 
-Instructors can initially share only the problem statement, then use the reference solution for code review. The reference is a design to understand and critique, not code to copy blindly.
+If you teach Python, you can give students the problem statement first and keep the reference implementation for the later review.
 
 ## Publication status
 
-**8 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
+**8 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
-15 domains × 20 planned challenges:
+The plan covers 15 areas, with 20 challenges in each:
+
 1. Python Internals
 2. OOP, Metaclasses & Descriptors
 3. Functional Programming & Decorators
@@ -40,29 +43,31 @@ Instructors can initially share only the problem statement, then use the referen
 14. Data Engineering & Scientific Computing
 15. Compiler Design, Interpreters & Python Tooling
 
-## Difficulty
+## Difficulty levels
 
-- **Advanced:** advanced concepts under explicit constraints.
-- **Expert:** invariants, failure handling, concurrency, or resource management.
-- **Master:** system-level design and explicit trade-off analysis.
-- **Research:** open-ended or experimental work with reproducible methodology.
+- **Advanced:** several advanced concepts under explicit constraints.
+- **Expert:** correctness depends on invariants, failure handling, concurrency, or resource management.
+- **Master:** system-level design with careful trade-off analysis.
+- **Research:** an open or experimental problem with a reproducible method.
 
-Beginner exercises are excluded. Planned distribution per domain: 5 Advanced, 7 Expert, 5 Master, 3 Research.
-
-## What every challenge teaches
-
-A precise problem statement; prerequisites and invariants; alternative designs with trade-offs; a complete reference implementation; automated tests; time/space complexity; operational limitations.
+Beginner exercises are outside the scope of this collection. The planned mix per domain is 5 Advanced, 7 Expert, 5 Master, and 3 Research challenges.
 
 ## Published challenges
 
-- [PY-001 — Bounded Async Priority Queue with Starvation Resistance](challenges/06-asyncio/PY-001.md): [solution](solutions/PY_001/solution.py) · [tests](tests/test_py001.py)
-- [PY-002 — Thread-Safe TTL Cache with Single-Flight Loading](challenges/07-memory-performance/PY-002.md): [solution](solutions/PY_002/solution.py) · [tests](tests/test_py002.py)
-
-Detailed teaching walkthroughs are available on the challenge pages and in the [Persian learning guide](docs/learning-guide.fa.md).
+| ID | Topic | Materials |
+|---|---|---|
+| PY-001 | Async priority queue with starvation resistance | [Problem and walkthrough](challenges/06-asyncio/PY-001.md) · [Code](solutions/PY_001/solution.py) · [Tests](tests/test_py001.py) |
+| PY-002 | Thread-safe TTL cache with single-flight loading | [Problem and walkthrough](challenges/07-memory-performance/PY-002.md) · [Code](solutions/PY_002/solution.py) · [Tests](tests/test_py002.py) |
+| PY-003 | Validated descriptor with per-instance defaults | [EN](challenges/01-python-internals/PY-003.en.md) · [FA](challenges/01-python-internals/PY-003.fa.md) · [RU](challenges/01-python-internals/PY-003.ru.md) · [Code](solutions/PY_003/solution.py) · [Tests](tests/test_py003.py) |
+| PY-004 | Stable, deterministic topological ordering | [EN](challenges/04-algorithms/PY-004.en.md) · [FA](challenges/04-algorithms/PY-004.fa.md) · [RU](challenges/04-algorithms/PY-004.ru.md) · [Code](solutions/PY_004/solution.py) · [Tests](tests/test_py004.py) |
+| PY-005 | Pure exponential retry schedule with bounded jitter | [EN](challenges/03-functional/PY-005.en.md) · [FA](challenges/03-functional/PY-005.fa.md) · [RU](challenges/03-functional/PY-005.ru.md) · [Code](solutions/PY_005/solution.py) · [Tests](tests/test_py005.py) |
+| PY-006 | Linearizable one-shot result cell | [EN](challenges/05-concurrency/PY-006.en.md) · [FA](challenges/05-concurrency/PY-006.fa.md) · [RU](challenges/05-concurrency/PY-006.ru.md) · [Code](solutions/PY_006/solution.py) · [Tests](tests/test_py006.py) |
+| PY-007 | Streaming JSON Lines decoder with bounded memory | [EN](challenges/14-data-science/PY-007.en.md) · [FA](challenges/14-data-science/PY-007.fa.md) · [RU](challenges/14-data-science/PY-007.ru.md) · [Code](solutions/PY_007/solution.py) · [Tests](tests/test_py007.py) |
+| PY-008 | Length-prefixed binary frame decoder | [EN](challenges/09-networking/PY-008.en.md) · [FA](challenges/09-networking/PY-008.fa.md) · [RU](challenges/09-networking/PY-008.ru.md) · [Code](solutions/PY_008/solution.py) · [Tests](tests/test_py008.py) |
 
 ## Development setup
 
-Python 3.11+:
+Python 3.11 or newer is recommended.
 
 ```bash
 python -m venv .venv
@@ -73,31 +78,18 @@ python -m pytest -v
 ruff check .
 ```
 
-pytest runs tests; pytest-asyncio supports coroutine tests; Ruff checks style and selected static issues; GitHub Actions runs configured checks across supported Python versions.
+pytest runs the test suite, pytest-asyncio handles coroutine tests, and Ruff checks style and selected static issues. GitHub Actions runs the checks configured for the supported Python versions.
 
-## Engineering principles
+## How we approach the exercises
 
-Correctness before optimization. Define invariants before coding. Test failure paths, not only happy paths. Passing tests cover specific scenarios, not every possible production condition. Read and state limitations explicitly.
+Correctness comes before optimization. Tests should cover ordinary input, boundaries, and failure paths. A green test suite tells you that the tested cases pass; it does not prove that a component is production-ready. Every solution should state what it does not handle as clearly as what it does.
 
-See [difficulty levels](docs/difficulty-levels.md), [solution guidelines](docs/solution-guidelines.md), [learning roadmap](docs/learning-roadmap.md), and [contributing](CONTRIBUTING.md).
+## Further reading
+
+- [Learning guide (Persian)](docs/learning-guide.fa.md)
+- [Difficulty levels](docs/difficulty-levels.md)
+- [Solution guidelines](docs/solution-guidelines.md)
+- [Learning roadmap](docs/learning-roadmap.md)
+- [Contributing](CONTRIBUTING.md)
 
 MIT License.
-
-
-### PY-003 — Validated Descriptor with Per-Instance Defaults
-[English](challenges/01-python-internals/PY-003.en.md) · [فارسی](challenges/01-python-internals/PY-003.fa.md) · [Русский](challenges/01-python-internals/PY-003.ru.md) · [code](solutions/PY_003/solution.py) · [tests](tests/test_py003.py)
-
-### PY-004 — Deterministic Stable Topological Ordering
-[English](challenges/04-algorithms/PY-004.en.md) · [فارسی](challenges/04-algorithms/PY-004.fa.md) · [Русский](challenges/04-algorithms/PY-004.ru.md) · [code](solutions/PY_004/solution.py) · [tests](tests/test_py004.py)
-
-### PY-005 — Pure Exponential Retry Schedule with Bounded Jitter
-[English](challenges/03-functional/PY-005.en.md) · [فارسی](challenges/03-functional/PY-005.fa.md) · [Русский](challenges/03-functional/PY-005.ru.md) · [code](solutions/PY_005/solution.py) · [tests](tests/test_py005.py)
-
-### PY-006 — Linearizable One-Shot Result Cell
-[English](challenges/05-concurrency/PY-006.en.md) · [فارسی](challenges/05-concurrency/PY-006.fa.md) · [Русский](challenges/05-concurrency/PY-006.ru.md) · [code](solutions/PY_006/solution.py) · [tests](tests/test_py006.py)
-
-### PY-007 — Bounded-Memory Streaming JSON Lines Decoder
-[English](challenges/14-data-science/PY-007.en.md) · [فارسی](challenges/14-data-science/PY-007.fa.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [code](solutions/PY_007/solution.py) · [tests](tests/test_py007.py)
-
-### PY-008 — Bounded-Memory Length-Prefixed Binary Frame Decoder
-[English](challenges/09-networking/PY-008.en.md) · [فارسی](challenges/09-networking/PY-008.fa.md) · [Русский](challenges/09-networking/PY-008.ru.md) · [code](solutions/PY_008/solution.py) · [tests](tests/test_py008.py)
