@@ -4,20 +4,20 @@ from solutions.PY_007.solution import JSONLDecodeError, iter_jsonl
 
 
 def test_arbitrary_utf8_chunk_boundaries():
-    chunks = [b'{"name":"caf', b'\\xc3', b'\\xa9"}\\n[1,', b'2]\\n']
+    chunks = [b'{"name":"caf', b'\xc3', b'\xa9"}\n[1,', b'2]\n']
     assert list(iter_jsonl(chunks)) == [(1, {"name": "café"}), (2, [1, 2])]
 
 
 def test_crlf_blank_and_unterminated_final_record():
-    assert list(iter_jsonl([b'{"a":1}\\r\\n\\n', b'{"b":2}'])) == [(1, {"a": 1}), (3, {"b": 2})]
+    assert list(iter_jsonl([b'{"a":1}\r\n\n', b'{"b":2}'])) == [(1, {"a": 1}), (3, {"b": 2})]
 
 
 def test_blank_can_be_rejected():
     with pytest.raises(JSONLDecodeError, match="line 1"):
-        list(iter_jsonl([b'\\n'], skip_blank=False))
+        list(iter_jsonl([b'\n'], skip_blank=False))
 
 
-@pytest.mark.parametrize("chunks", [[b'{bad}\\n'], [b'\\xff\\n']])
+@pytest.mark.parametrize("chunks", [[b'{bad}\n'], [b'\xff\n']])
 def test_bad_json_and_utf8_report_line(chunks):
     with pytest.raises(JSONLDecodeError, match="line 1"):
         list(iter_jsonl(chunks))
