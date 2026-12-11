@@ -82,3 +82,19 @@ Correctness before optimization. Define invariants before coding. Test failure p
 See [difficulty levels](docs/difficulty-levels.md), [solution guidelines](docs/solution-guidelines.md), [learning roadmap](docs/learning-roadmap.md), and [contributing](CONTRIBUTING.md).
 
 MIT License.
+
+
+### PY-003 — Validated Descriptor with Per-Instance Defaults
+[English](challenges/01-python-internals/PY-003.en.md) · [فارسی](challenges/01-python-internals/PY-003.fa.md) · [Русский](challenges/01-python-internals/PY-003.ru.md) · [code](solutions/PY_003/solution.py) · [tests](tests/test_py003.py)
+
+### PY-004 — Deterministic Stable Topological Ordering
+[English](challenges/04-algorithms/PY-004.en.md) · [فارسی](challenges/04-algorithms/PY-004.fa.md) · [Русский](challenges/04-algorithms/PY-004.ru.md) · [code](solutions/PY_004/solution.py) · [tests](tests/test_py004.py)
+
+### PY-005 — Pure Exponential Retry Schedule with Bounded Jitter
+[English](challenges/03-functional/PY-005.en.md) · [فارسی](challenges/03-functional/PY-005.fa.md) · [Русский](challenges/03-functional/PY-005.ru.md) · [code](solutions/PY_005/solution.py) · [tests](tests/test_py005.py)
+
+### PY-006 — Linearizable One-Shot Result Cell
+[English](challenges/05-concurrency/PY-006.en.md) · [فارسی](challenges/05-concurrency/PY-006.fa.md) · [Русский](challenges/05-concurrency/PY-006.ru.md) · [code](solutions/PY_006/solution.py) · [tests](tests/test_py006.py)
+
+### PY-007 — Bounded-Memory Streaming JSON Lines Decoder
+[English](challenges/14-data-science/PY-007.en.md) · [فارسی](challenges/14-data-science/PY-007.fa.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [code](solutions/PY_007/solution.py) · [tests](tests/test_py007.py)
