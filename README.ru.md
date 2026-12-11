@@ -82,3 +82,19 @@ pytest запускает тесты; pytest-asyncio поддерживает co
 См. [уровни сложности](docs/difficulty-levels.md), [стандарт решений](docs/solution-guidelines.md), [план обучения](docs/learning-roadmap.md) и [участие в проекте](CONTRIBUTING.md).
 
 Лицензия MIT.
+
+
+### PY-003 — Validated Descriptor with Per-Instance Defaults
+[Русский](challenges/01-python-internals/PY-003.ru.md) · [English](challenges/01-python-internals/PY-003.en.md) · [فارسی](challenges/01-python-internals/PY-003.fa.md) · [код](solutions/PY_003/solution.py) · [тесты](tests/test_py003.py)
+
+### PY-004 — Deterministic Stable Topological Ordering
+[Русский](challenges/04-algorithms/PY-004.ru.md) · [English](challenges/04-algorithms/PY-004.en.md) · [فارسی](challenges/04-algorithms/PY-004.fa.md) · [код](solutions/PY_004/solution.py) · [тесты](tests/test_py004.py)
+
+### PY-005 — Pure Exponential Retry Schedule with Bounded Jitter
+[Русский](challenges/03-functional/PY-005.ru.md) · [English](challenges/03-functional/PY-005.en.md) · [فارسی](challenges/03-functional/PY-005.fa.md) · [код](solutions/PY_005/solution.py) · [тесты](tests/test_py005.py)
+
+### PY-006 — Linearizable One-Shot Result Cell
+[Русский](challenges/05-concurrency/PY-006.ru.md) · [English](challenges/05-concurrency/PY-006.en.md) · [فارسی](challenges/05-concurrency/PY-006.fa.md) · [код](solutions/PY_006/solution.py) · [тесты](tests/test_py006.py)
+
+### PY-007 — Bounded-Memory Streaming JSON Lines Decoder
+[Русский](challenges/14-data-science/PY-007.ru.md) · [English](challenges/14-data-science/PY-007.en.md) · [فارسی](challenges/14-data-science/PY-007.fa.md) · [код](solutions/PY_007/solution.py) · [тесты](tests/test_py007.py)
