@@ -20,7 +20,7 @@ def iter_jsonl(chunks: Iterable[bytes], *, max_line_bytes: int = 1_048_576,
     line_number = 0
 
     def decode_record(raw: bytes, number: int) -> tuple[int, Any] | None:
-        if raw.endswith(b"\\r"):
+        if raw.endswith(b"\r"):
             raw = raw[:-1]
         if not raw.strip():
             if skip_blank:
@@ -36,7 +36,7 @@ def iter_jsonl(chunks: Iterable[bytes], *, max_line_bytes: int = 1_048_576,
             raise TypeError("all chunks must be bytes")
         start = 0
         while True:
-            newline = chunk.find(b"\\n", start)
+            newline = chunk.find(b"\n", start)
             piece = chunk[start:] if newline < 0 else chunk[start:newline]
             buffer.extend(piece)
             if len(buffer) > max_line_bytes:
