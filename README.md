@@ -19,7 +19,7 @@ Instructors can initially share only the problem statement, then use the referen
 
 ## Publication status
 
-**2 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
+**7 of the 300 planned challenges are currently published.** See the [challenge catalog](challenges/README.md) for the actual count. A challenge counts as published only when its statement, implementation, and tests are available.
 
 ## Curriculum
 
