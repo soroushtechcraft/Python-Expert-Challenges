@@ -21,7 +21,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**8 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**13 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -64,6 +64,11 @@ Beginner exercises are outside the scope of this collection. The planned mix per
 | PY-006 | Linearizable one-shot result cell | [EN](challenges/05-concurrency/PY-006.en.md) · [FA](challenges/05-concurrency/PY-006.fa.md) · [RU](challenges/05-concurrency/PY-006.ru.md) · [Code](solutions/PY_006/solution.py) · [Tests](tests/test_py006.py) |
 | PY-007 | Streaming JSON Lines decoder with bounded memory | [EN](challenges/14-data-science/PY-007.en.md) · [FA](challenges/14-data-science/PY-007.fa.md) · [RU](challenges/14-data-science/PY-007.ru.md) · [Code](solutions/PY_007/solution.py) · [Tests](tests/test_py007.py) |
 | PY-008 | Length-prefixed binary frame decoder | [EN](challenges/09-networking/PY-008.en.md) · [FA](challenges/09-networking/PY-008.fa.md) · [RU](challenges/09-networking/PY-008.ru.md) · [Code](solutions/PY_008/solution.py) · [Tests](tests/test_py008.py) |
+| PY-009 | Inheritance-safe validated descriptors | [EN](challenges/02-oop/PY-009.en.md) · [FA](challenges/02-oop/PY-009.fa.md) · [RU](challenges/02-oop/PY-009.ru.md) · [Code](solutions/PY_009/solution.py) · [Tests](tests/test_py009.py) |
+| PY-010 | Thread-safe idempotent transactional outbox | [EN](challenges/08-design-patterns/PY-010.en.md) · [FA](challenges/08-design-patterns/PY-010.fa.md) · [RU](challenges/08-design-patterns/PY-010.ru.md) · [Code](solutions/PY_010/solution.py) · [Tests](tests/test_py010.py) |
+| PY-011 | Optimistic concurrency control with SQLite | [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [RU](challenges/11-databases/PY-011.ru.md) · [Code](solutions/PY_011/solution.py) · [Tests](tests/test_py011.py) |
+| PY-012 | Cross-platform archive path traversal defense | [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [RU](challenges/12-security/PY-012.ru.md) · [Code](solutions/PY_012/solution.py) · [Tests](tests/test_py012.py) |
+| PY-013 | Deterministic fault injection for recovery testing | [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [RU](challenges/13-testing/PY-013.ru.md) · [Code](solutions/PY_013/solution.py) · [Tests](tests/test_py013.py) |
 
 ## Development setup
 
