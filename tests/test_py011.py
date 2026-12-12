@@ -10,6 +10,7 @@ def test_stale_writer():
     assert read(c,"d")==("winner",1)
 def test_invalid_and_missing():
     c=db()
-    with pytest.raises(ValueError): update(c,"d",True,"x")
+    for value in (True,1.5,"1"):
+        with pytest.raises(ValueError): update(c,"d",value,"x")
     with pytest.raises(ConflictError): update(c,"absent",0,"x")
     with pytest.raises(KeyError): read(c,"absent")
