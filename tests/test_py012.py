@@ -41,3 +41,8 @@ def test_nul_colon_and_limit():
         validate_archive_members(["a", "b"], max_members=1)
     with pytest.raises(ValueError):
         validate_archive_members([], max_members=True)
+
+
+def test_non_string_member_is_rejected():
+    with pytest.raises(UnsafeArchivePath):
+        safe_member_path(123)
