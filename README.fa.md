@@ -1,5 +1,7 @@
 # چالش‌های تخصصی پایتون | SoroushTechCraft
 
+![SoroushTechCraft](https://img.shields.io/badge/SOROUSH%20TECH%20CRAFT-Black%20%2F%20Emerald-00E676?style=for-the-badge&labelColor=111111) ![Curriculum](https://img.shields.io/badge/Python%20Challenges-Advanced%20%E2%86%92%20Research-00C853?style=for-the-badge&labelColor=111111)
+
 این مخزن قرار است به‌مرور به مجموعه‌ای از ۳۰۰ تمرین جدی پایتون تبدیل شود؛ از سطح Advanced تا مسئله‌های پژوهش‌محور. هر تمرینِ منتشرشده باید صورت مسئله روشن، کد مرجع و تست داشته باشد تا بتوانید هم راه‌حل خودتان را بسنجید و هم دربارهٔ تصمیم‌های فنی آن بحث کنید.
 
 اینجا قرار نیست فقط کد را اجرا کنید و از سبزشدن تست‌ها عبور کنید. مهم‌تر این است که بفهمید چرا یک طراحی انتخاب شده و در چه شرایطی ممکن است جواب ندهد.
@@ -65,7 +67,7 @@
 | PY-007 | Decoder جریانی JSON Lines با حافظهٔ محدود | [فارسی](challenges/14-data-science/PY-007.fa.md) · [English](challenges/14-data-science/PY-007.en.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [کد](solutions/PY_007/solution.py) · [تست](tests/test_py007.py) |
 | PY-008 | Decoder جریانی فریم‌های باینری با طول پیشوندی | [فارسی](challenges/09-networking/PY-008.fa.md) · [English](challenges/09-networking/PY-008.en.md) · [Русский](challenges/09-networking/PY-008.ru.md) · [کد](solutions/PY_008/solution.py) · [تست](tests/test_py008.py) |
 | PY-009 | Descriptor اعتبارسنج با فرادادهٔ ایمن در وراثت | [فارسی](challenges/02-oop/PY-009.fa.md) · [English](challenges/02-oop/PY-009.en.md) · [Русский](challenges/02-oop/PY-009.ru.md) · [کد](solutions/PY_009/solution.py) · [تست](tests/test_py009.py) |
-| PY-010 | Outbox تراکنشی هم‌زمان و Idempotent | [فارسی](challenges/08-design-patterns/PY-010.fa.md) · [English](challenges/08-design-patterns/PY-010.en.md) · [Русский](challenges/08-design-patterns/PY-010.ru.md) · [کد](solutions/PY_010/solution.py) · [تست](tests/test_py010.py) |
+| PY-010 | Outbox درون‌پردازه‌ای هم‌زمان و Idempotent | [فارسی](challenges/08-design-patterns/PY-010.fa.md) · [English](challenges/08-design-patterns/PY-010.en.md) · [Русский](challenges/08-design-patterns/PY-010.ru.md) · [کد](solutions/PY_010/solution.py) · [تست](tests/test_py010.py) |
 | PY-011 | کنترل هم‌زمانی خوش‌بینانه با SQLite | [فارسی](challenges/11-databases/PY-011.fa.md) · [English](challenges/11-databases/PY-011.en.md) · [Русский](challenges/11-databases/PY-011.ru.md) · [کد](solutions/PY_011/solution.py) · [تست](tests/test_py011.py) |
 | PY-012 | دفاع چندسکویی در برابر Path Traversal آرشیو | [فارسی](challenges/12-security/PY-012.fa.md) · [English](challenges/12-security/PY-012.en.md) · [Русский](challenges/12-security/PY-012.ru.md) · [کد](solutions/PY_012/solution.py) · [تست](tests/test_py012.py) |
 | PY-013 | تزریق قطعی خطا برای آزمون بازیابی | [فارسی](challenges/13-testing/PY-013.fa.md) · [English](challenges/13-testing/PY-013.en.md) · [Русский](challenges/13-testing/PY-013.ru.md) · [کد](solutions/PY_013/solution.py) · [تست](tests/test_py013.py) |
