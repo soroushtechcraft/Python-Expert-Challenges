@@ -21,7 +21,7 @@
 
 ## Статус публикации
 
-**Опубликовано 8 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Опубликовано 13 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
 
 ## Учебная программа
 
@@ -64,6 +64,11 @@
 | PY-006 | Линеаризуемая ячейка однократной публикации результата | [RU](challenges/05-concurrency/PY-006.ru.md) · [EN](challenges/05-concurrency/PY-006.en.md) · [FA](challenges/05-concurrency/PY-006.fa.md) · [Код](solutions/PY_006/solution.py) · [Тесты](tests/test_py006.py) |
 | PY-007 | Потоковый декодер JSON Lines с ограниченной памятью | [RU](challenges/14-data-science/PY-007.ru.md) · [EN](challenges/14-data-science/PY-007.en.md) · [FA](challenges/14-data-science/PY-007.fa.md) · [Код](solutions/PY_007/solution.py) · [Тесты](tests/test_py007.py) |
 | PY-008 | Декодер бинарных кадров с префиксом длины | [RU](challenges/09-networking/PY-008.ru.md) · [EN](challenges/09-networking/PY-008.en.md) · [FA](challenges/09-networking/PY-008.fa.md) · [Код](solutions/PY_008/solution.py) · [Тесты](tests/test_py008.py) |
+| PY-009 | Проверяемые дескрипторы с безопасным наследованием | [RU](challenges/02-oop/PY-009.ru.md) · [EN](challenges/02-oop/PY-009.en.md) · [FA](challenges/02-oop/PY-009.fa.md) · [Код](solutions/PY_009/solution.py) · [Тесты](tests/test_py009.py) |
+| PY-010 | Потокобезопасный транзакционный Outbox | [RU](challenges/08-design-patterns/PY-010.ru.md) · [EN](challenges/08-design-patterns/PY-010.en.md) · [FA](challenges/08-design-patterns/PY-010.fa.md) · [Код](solutions/PY_010/solution.py) · [Тесты](tests/test_py010.py) |
+| PY-011 | Оптимистическое управление конкурентностью в SQLite | [RU](challenges/11-databases/PY-011.ru.md) · [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [Код](solutions/PY_011/solution.py) · [Тесты](tests/test_py011.py) |
+| PY-012 | Межплатформенная защита от Path Traversal в архивах | [RU](challenges/12-security/PY-012.ru.md) · [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [Код](solutions/PY_012/solution.py) · [Тесты](tests/test_py012.py) |
+| PY-013 | Детерминированное внедрение отказов для тестирования восстановления | [RU](challenges/13-testing/PY-013.ru.md) · [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [Код](solutions/PY_013/solution.py) · [Тесты](tests/test_py013.py) |
 
 ## Настройка окружения
 
