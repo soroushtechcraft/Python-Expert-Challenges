@@ -1,5 +1,7 @@
 # Python Expert Challenges | SoroushTechCraft
 
+![SoroushTechCraft](https://img.shields.io/badge/SOROUSH%20TECH%20CRAFT-Black%20%2F%20Emerald-00E676?style=for-the-badge&labelColor=111111) ![Curriculum](https://img.shields.io/badge/Python%20Challenges-Advanced%20%E2%86%92%20Research-00C853?style=for-the-badge&labelColor=111111)
+
 This repository is a growing collection of demanding Python exercises. The plan is to build a 300-challenge curriculum, from Advanced work to research-oriented problems. Each published exercise comes with a clear contract, a reference implementation, and tests that let you check the important cases yourself.
 
 The point is to understand the engineering decisions behind the code—not just to make the tests pass.
@@ -65,7 +67,7 @@ Beginner exercises are outside the scope of this collection. The planned mix per
 | PY-007 | Streaming JSON Lines decoder with bounded memory | [EN](challenges/14-data-science/PY-007.en.md) · [FA](challenges/14-data-science/PY-007.fa.md) · [RU](challenges/14-data-science/PY-007.ru.md) · [Code](solutions/PY_007/solution.py) · [Tests](tests/test_py007.py) |
 | PY-008 | Length-prefixed binary frame decoder | [EN](challenges/09-networking/PY-008.en.md) · [FA](challenges/09-networking/PY-008.fa.md) · [RU](challenges/09-networking/PY-008.ru.md) · [Code](solutions/PY_008/solution.py) · [Tests](tests/test_py008.py) |
 | PY-009 | Inheritance-safe validated descriptors | [EN](challenges/02-oop/PY-009.en.md) · [FA](challenges/02-oop/PY-009.fa.md) · [RU](challenges/02-oop/PY-009.ru.md) · [Code](solutions/PY_009/solution.py) · [Tests](tests/test_py009.py) |
-| PY-010 | Thread-safe idempotent transactional outbox | [EN](challenges/08-design-patterns/PY-010.en.md) · [FA](challenges/08-design-patterns/PY-010.fa.md) · [RU](challenges/08-design-patterns/PY-010.ru.md) · [Code](solutions/PY_010/solution.py) · [Tests](tests/test_py010.py) |
+| PY-010 | Process-local thread-safe idempotent outbox | [EN](challenges/08-design-patterns/PY-010.en.md) · [FA](challenges/08-design-patterns/PY-010.fa.md) · [RU](challenges/08-design-patterns/PY-010.ru.md) · [Code](solutions/PY_010/solution.py) · [Tests](tests/test_py010.py) |
 | PY-011 | Optimistic concurrency control with SQLite | [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [RU](challenges/11-databases/PY-011.ru.md) · [Code](solutions/PY_011/solution.py) · [Tests](tests/test_py011.py) |
 | PY-012 | Cross-platform archive path traversal defense | [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [RU](challenges/12-security/PY-012.ru.md) · [Code](solutions/PY_012/solution.py) · [Tests](tests/test_py012.py) |
 | PY-013 | Deterministic fault injection for recovery testing | [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [RU](challenges/13-testing/PY-013.ru.md) · [Code](solutions/PY_013/solution.py) · [Tests](tests/test_py013.py) |
