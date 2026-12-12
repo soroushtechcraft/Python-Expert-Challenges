@@ -32,7 +32,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 - [PY-008 — Bounded-Memory Length-Prefixed Binary Frame Decoder](09-networking/PY-008.en.md) — Advanced · [FA](09-networking/PY-008.fa.md) · [RU](09-networking/PY-008.ru.md)
 
 - [PY-009 — Composable Validated Descriptors with Inheritance-Safe Metadata](02-oop/PY-009.en.md) — Advanced · [FA](02-oop/PY-009.fa.md) · [RU](02-oop/PY-009.ru.md) · [Code](../solutions/PY_009/solution.py) · [Tests](../tests/test_py009.py)
-- [PY-010 — Thread-Safe Idempotent Transactional Outbox](08-design-patterns/PY-010.en.md) — Advanced · [FA](08-design-patterns/PY-010.fa.md) · [RU](08-design-patterns/PY-010.ru.md) · [Code](../solutions/PY_010/solution.py) · [Tests](../tests/test_py010.py)
+- [PY-010 — Process-Local Thread-Safe Idempotent Outbox](08-design-patterns/PY-010.en.md) — Advanced · [FA](08-design-patterns/PY-010.fa.md) · [RU](08-design-patterns/PY-010.ru.md) · [Code](../solutions/PY_010/solution.py) · [Tests](../tests/test_py010.py)
 - [PY-011 — Optimistic Concurrency Control with SQLite](11-databases/PY-011.en.md) — Advanced · [FA](11-databases/PY-011.fa.md) · [RU](11-databases/PY-011.ru.md) · [Code](../solutions/PY_011/solution.py) · [Tests](../tests/test_py011.py)
 - [PY-012 — Cross-Platform Archive Path Traversal Defense](12-security/PY-012.en.md) — Advanced · [FA](12-security/PY-012.fa.md) · [RU](12-security/PY-012.ru.md) · [Code](../solutions/PY_012/solution.py) · [Tests](../tests/test_py012.py)
 - [PY-013 — Deterministic Fault Injection for Recovery Testing](13-testing/PY-013.en.md) — Advanced · [FA](13-testing/PY-013.fa.md) · [RU](13-testing/PY-013.ru.md) · [Code](../solutions/PY_013/solution.py) · [Tests](../tests/test_py013.py)
