@@ -6,7 +6,7 @@ class UnsafeArchivePath(ValueError):
 
 
 def safe_member_path(name: str) -> tuple[str, ...]:
-    if not isinstance(name, str) or not name or "\\x00" in name:
+    if not isinstance(name, str) or not name or "\x00" in name:
         raise UnsafeArchivePath("invalid member name")
 
     normalized = name.replace("\\", "/")
