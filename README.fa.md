@@ -21,7 +21,7 @@
 
 ## وضعیت انتشار
 
-**تا این لحظه ۸ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**تا این لحظه ۱۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
 
 ## سرفصل‌ها
 
@@ -64,6 +64,11 @@
 | PY-006 | سلول نتیجهٔ یک‌بارانتشار با تضمین هم‌زمانی | [فارسی](challenges/05-concurrency/PY-006.fa.md) · [English](challenges/05-concurrency/PY-006.en.md) · [Русский](challenges/05-concurrency/PY-006.ru.md) · [کد](solutions/PY_006/solution.py) · [تست](tests/test_py006.py) |
 | PY-007 | Decoder جریانی JSON Lines با حافظهٔ محدود | [فارسی](challenges/14-data-science/PY-007.fa.md) · [English](challenges/14-data-science/PY-007.en.md) · [Русский](challenges/14-data-science/PY-007.ru.md) · [کد](solutions/PY_007/solution.py) · [تست](tests/test_py007.py) |
 | PY-008 | Decoder جریانی فریم‌های باینری با طول پیشوندی | [فارسی](challenges/09-networking/PY-008.fa.md) · [English](challenges/09-networking/PY-008.en.md) · [Русский](challenges/09-networking/PY-008.ru.md) · [کد](solutions/PY_008/solution.py) · [تست](tests/test_py008.py) |
+| PY-009 | Descriptor اعتبارسنج با فرادادهٔ ایمن در وراثت | [فارسی](challenges/02-oop/PY-009.fa.md) · [English](challenges/02-oop/PY-009.en.md) · [Русский](challenges/02-oop/PY-009.ru.md) · [کد](solutions/PY_009/solution.py) · [تست](tests/test_py009.py) |
+| PY-010 | Outbox تراکنشی هم‌زمان و Idempotent | [فارسی](challenges/08-design-patterns/PY-010.fa.md) · [English](challenges/08-design-patterns/PY-010.en.md) · [Русский](challenges/08-design-patterns/PY-010.ru.md) · [کد](solutions/PY_010/solution.py) · [تست](tests/test_py010.py) |
+| PY-011 | کنترل هم‌زمانی خوش‌بینانه با SQLite | [فارسی](challenges/11-databases/PY-011.fa.md) · [English](challenges/11-databases/PY-011.en.md) · [Русский](challenges/11-databases/PY-011.ru.md) · [کد](solutions/PY_011/solution.py) · [تست](tests/test_py011.py) |
+| PY-012 | دفاع چندسکویی در برابر Path Traversal آرشیو | [فارسی](challenges/12-security/PY-012.fa.md) · [English](challenges/12-security/PY-012.en.md) · [Русский](challenges/12-security/PY-012.ru.md) · [کد](solutions/PY_012/solution.py) · [تست](tests/test_py012.py) |
+| PY-013 | تزریق قطعی خطا برای آزمون بازیابی | [فارسی](challenges/13-testing/PY-013.fa.md) · [English](challenges/13-testing/PY-013.en.md) · [Русский](challenges/13-testing/PY-013.ru.md) · [کد](solutions/PY_013/solution.py) · [تست](tests/test_py013.py) |
 
 ## راه‌اندازی محیط توسعه
 
