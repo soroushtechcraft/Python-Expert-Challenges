@@ -1,10 +1,10 @@
 from __future__ import annotations
 
+from collections.abc import Hashable
 from dataclasses import dataclass
 from math import isfinite
 from threading import Lock
 from time import monotonic
-from typing import Hashable
 
 
 @dataclass(frozen=True)
