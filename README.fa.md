@@ -23,7 +23,7 @@
 
 ## وضعیت انتشار
 
-**تا این لحظه ۱۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**تا این لحظه ۱۸ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
 
 ## سرفصل‌ها
 
@@ -71,6 +71,12 @@
 | PY-011 | کنترل هم‌زمانی خوش‌بینانه با SQLite | [فارسی](challenges/11-databases/PY-011.fa.md) · [English](challenges/11-databases/PY-011.en.md) · [Русский](challenges/11-databases/PY-011.ru.md) · [کد](solutions/PY_011/solution.py) · [تست](tests/test_py011.py) |
 | PY-012 | دفاع چندسکویی در برابر Path Traversal آرشیو | [فارسی](challenges/12-security/PY-012.fa.md) · [English](challenges/12-security/PY-012.en.md) · [Русский](challenges/12-security/PY-012.ru.md) · [کد](solutions/PY_012/solution.py) · [تست](tests/test_py012.py) |
 | PY-013 | تزریق قطعی خطا برای آزمون بازیابی | [فارسی](challenges/13-testing/PY-013.fa.md) · [English](challenges/13-testing/PY-013.en.md) · [Русский](challenges/13-testing/PY-013.ru.md) · [کد](solutions/PY_013/solution.py) · [تست](tests/test_py013.py) |
+
+| PY-014 | رجیستری محدود کلیدهای Idempotency با Claim اتمی | [فارسی](challenges/10-distributed-systems/PY-014.fa.md) · [English](challenges/10-distributed-systems/PY-014.en.md) · [Русский](challenges/10-distributed-systems/PY-014.ru.md) · [کد](solutions/PY_014/solution.py) · [تست](tests/test_py014.py) |
+| PY-015 | پارسر Pratt با تقدم صریح و موقعیت منبع | [فارسی](challenges/15-compiler-tooling/PY-015.fa.md) · [English](challenges/15-compiler-tooling/PY-015.en.md) · [Русский](challenges/15-compiler-tooling/PY-015.ru.md) · [کد](solutions/PY_015/solution.py) · [تست](tests/test_py015.py) |
+| PY-016 | برآورد کوانتایل جریانی با الگوریتم P² | [فارسی](challenges/14-data-science/PY-016.fa.md) · [English](challenges/14-data-science/PY-016.en.md) · [Русский](challenges/14-data-science/PY-016.ru.md) · [کد](solutions/PY_016/solution.py) · [تست](tests/test_py016.py) |
+| PY-017 | نگاشت هویتی ضعیف با ایمنی چرخه عمر در برابر ABA | [فارسی](challenges/01-python-internals/PY-017.fa.md) · [English](challenges/01-python-internals/PY-017.en.md) · [Русский](challenges/01-python-internals/PY-017.ru.md) · [کد](solutions/PY_017/solution.py) · [تست](tests/test_py017.py) |
+| PY-018 | گراف وابستگی Descriptor با تشخیص چرخه | [فارسی](challenges/02-oop/PY-018.fa.md) · [English](challenges/02-oop/PY-018.en.md) · [Русский](challenges/02-oop/PY-018.ru.md) · [کد](solutions/PY_018/solution.py) · [تست](tests/test_py018.py) |
 
 ## راه‌اندازی محیط توسعه
 
