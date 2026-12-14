@@ -1,6 +1,6 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with a corresponding implementation and tests are counted as complete.
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **18 of 300 challenges are currently complete.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
