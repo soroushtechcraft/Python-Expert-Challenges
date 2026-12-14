@@ -36,7 +36,7 @@ class P2Quantile:
         for i in (1, 2, 3):
             delta = self.desired[i] - self.n[i]
             direction = 1 if delta >= 1 else -1 if delta <= -1 else 0
-            if direction and self.n[i+direction] - self.n[i] > direction:
+            if direction and ((direction == 1 and self.n[i + 1] - self.n[i] > 1) or (direction == -1 and self.n[i - 1] - self.n[i] < -1)):
                 a = (self.n[i] - self.n[i-1] + direction) * (self.q[i+1] - self.q[i]) / (self.n[i+1] - self.n[i])
                 b = (self.n[i+1] - self.n[i] - direction) * (self.q[i] - self.q[i-1]) / (self.n[i] - self.n[i-1])
                 candidate = self.q[i] + direction * (a + b) / (self.n[i+1] - self.n[i-1])
