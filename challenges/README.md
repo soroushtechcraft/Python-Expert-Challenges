@@ -4,8 +4,8 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
-| 01 | Python Internals | 20 | 1 |
-| 02 | OOP, Metaclasses & Descriptors | 20 | 1 |
+| 01 | Python Internals | 20 | 2 |
+| 02 | OOP, Metaclasses & Descriptors | 20 | 2 |
 | 03 | Functional Programming & Decorators | 20 | 1 |
 | 04 | Algorithms & Advanced Data Structures | 20 | 1 |
 | 05 | Concurrency, Threading & Multiprocessing | 20 | 1 |
@@ -13,12 +13,12 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 | 07 | Memory Management & Performance | 20 | 1 |
 | 08 | Design Patterns & Software Architecture | 20 | 1 |
 | 09 | Networking & Socket Programming | 20 | 1 |
-| 10 | APIs, Distributed Systems & Microservices | 20 | 0 |
+| 10 | APIs, Distributed Systems & Microservices | 20 | 1 |
 | 11 | Database Engineering & Optimization | 20 | 1 |
 | 12 | Security Engineering & Secure Coding | 20 | 1 |
 | 13 | Testing, Debugging & Reliability | 20 | 1 |
-| 14 | Data Engineering & Scientific Computing | 20 | 1 |
-| 15 | Compiler Design, Interpreters & Python Tooling | 20 | 0 |
+| 14 | Data Engineering & Scientific Computing | 20 | 2 |
+| 15 | Compiler Design, Interpreters & Python Tooling | 20 | 1 |
 
 ## Published challenges
 
@@ -36,3 +36,9 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 - [PY-011 — Optimistic Concurrency Control with SQLite](11-databases/PY-011.en.md) — Advanced · [FA](11-databases/PY-011.fa.md) · [RU](11-databases/PY-011.ru.md) · [Code](../solutions/PY_011/solution.py) · [Tests](../tests/test_py011.py)
 - [PY-012 — Cross-Platform Archive Path Traversal Defense](12-security/PY-012.en.md) — Advanced · [FA](12-security/PY-012.fa.md) · [RU](12-security/PY-012.ru.md) · [Code](../solutions/PY_012/solution.py) · [Tests](../tests/test_py012.py)
 - [PY-013 — Deterministic Fault Injection for Recovery Testing](13-testing/PY-013.en.md) — Advanced · [FA](13-testing/PY-013.fa.md) · [RU](13-testing/PY-013.ru.md) · [Code](../solutions/PY_013/solution.py) · [Tests](../tests/test_py013.py)
+
+- [PY-014 — Bounded Idempotency-Key Registry with Atomic Claims](10-distributed-systems/PY-014.en.md) — Expert · [FA](10-distributed-systems/PY-014.fa.md) · [RU](10-distributed-systems/PY-014.ru.md) · [Code](../solutions/PY_014/solution.py) · [Tests](../tests/test_py014.py)
+- [PY-015 — Pratt Parser with Explicit Precedence and Source Positions](15-compiler-tooling/PY-015.en.md) — Advanced · [FA](15-compiler-tooling/PY-015.fa.md) · [RU](15-compiler-tooling/PY-015.ru.md) · [Code](../solutions/PY_015/solution.py) · [Tests](../tests/test_py015.py)
+- [PY-016 — Streaming Quantile Estimation with the P² Algorithm](14-data-science/PY-016.en.md) — Expert · [FA](14-data-science/PY-016.fa.md) · [RU](14-data-science/PY-016.ru.md) · [Code](../solutions/PY_016/solution.py) · [Tests](../tests/test_py016.py)
+- [PY-017 — Weak Identity Map with ABA-Safe Object Lifetime](01-python-internals/PY-017.en.md) — Master · [FA](01-python-internals/PY-017.fa.md) · [RU](01-python-internals/PY-017.ru.md) · [Code](../solutions/PY_017/solution.py) · [Tests](../tests/test_py017.py)
+- [PY-018 — Descriptor Dependency Graph with Cycle Detection](02-oop/PY-018.en.md) — Research · [FA](02-oop/PY-018.fa.md) · [RU](02-oop/PY-018.ru.md) · [Code](../solutions/PY_018/solution.py) · [Tests](../tests/test_py018.py)
