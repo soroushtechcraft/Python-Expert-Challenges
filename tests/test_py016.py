@@ -34,3 +34,10 @@ def test_constant_stream_stays_constant():
     for _ in range(100):
         estimator.add(4)
     assert estimator.estimate() == 4
+
+
+def test_descending_stream_tracks_lower_median():
+    estimator = P2Quantile(0.5)
+    for value in range(1000, 0, -1):
+        estimator.add(value)
+    assert abs(estimator.estimate() - 500.5) < 8
