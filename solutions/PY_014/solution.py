@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from math import isfinite
 from threading import Lock
 from time import monotonic
 from typing import Hashable
@@ -18,7 +19,7 @@ class IdempotencyRegistry:
     def __init__(self, *, capacity: int, ttl: float, clock=monotonic):
         if isinstance(capacity, bool) or not isinstance(capacity, int) or capacity < 1:
             raise ValueError("capacity must be a positive integer")
-        if ttl <= 0:
+        if not isfinite(ttl) or ttl <= 0:
             raise ValueError("ttl must be positive")
         self._capacity, self._ttl, self._clock = capacity, float(ttl), clock
         self._lock = Lock()
