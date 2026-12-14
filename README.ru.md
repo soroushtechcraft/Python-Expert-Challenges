@@ -23,7 +23,7 @@
 
 ## Статус публикации
 
-**Опубликовано 13 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Опубликовано 18 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
 
 ## Учебная программа
 
@@ -71,6 +71,12 @@
 | PY-011 | Оптимистическое управление конкурентностью в SQLite | [RU](challenges/11-databases/PY-011.ru.md) · [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [Код](solutions/PY_011/solution.py) · [Тесты](tests/test_py011.py) |
 | PY-012 | Межплатформенная защита от Path Traversal в архивах | [RU](challenges/12-security/PY-012.ru.md) · [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [Код](solutions/PY_012/solution.py) · [Тесты](tests/test_py012.py) |
 | PY-013 | Детерминированное внедрение отказов для тестирования восстановления | [RU](challenges/13-testing/PY-013.ru.md) · [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [Код](solutions/PY_013/solution.py) · [Тесты](tests/test_py013.py) |
+
+| PY-014 | Ограниченный реестр ключей идемпотентности с атомарным захватом | [RU](challenges/10-distributed-systems/PY-014.ru.md) · [EN](challenges/10-distributed-systems/PY-014.en.md) · [FA](challenges/10-distributed-systems/PY-014.fa.md) · [Код](solutions/PY_014/solution.py) · [Тесты](tests/test_py014.py) |
+| PY-015 | Парсер Pratt с явным приоритетом и позициями в исходном тексте | [RU](challenges/15-compiler-tooling/PY-015.ru.md) · [EN](challenges/15-compiler-tooling/PY-015.en.md) · [FA](challenges/15-compiler-tooling/PY-015.fa.md) · [Код](solutions/PY_015/solution.py) · [Тесты](tests/test_py015.py) |
+| PY-016 | Поточная оценка квантиля алгоритмом P² | [RU](challenges/14-data-science/PY-016.ru.md) · [EN](challenges/14-data-science/PY-016.en.md) · [FA](challenges/14-data-science/PY-016.fa.md) · [Код](solutions/PY_016/solution.py) · [Тесты](tests/test_py016.py) |
+| PY-017 | Слабая карта идентичности с защитой от ABA | [RU](challenges/01-python-internals/PY-017.ru.md) · [EN](challenges/01-python-internals/PY-017.en.md) · [FA](challenges/01-python-internals/PY-017.fa.md) · [Код](solutions/PY_017/solution.py) · [Тесты](tests/test_py017.py) |
+| PY-018 | Граф зависимостей дескрипторов с обнаружением циклов | [RU](challenges/02-oop/PY-018.ru.md) · [EN](challenges/02-oop/PY-018.en.md) · [FA](challenges/02-oop/PY-018.fa.md) · [Код](solutions/PY_018/solution.py) · [Тесты](tests/test_py018.py) |
 
 ## Настройка окружения
 
