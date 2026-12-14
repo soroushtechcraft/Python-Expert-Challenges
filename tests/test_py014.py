@@ -57,3 +57,11 @@ def test_concurrent_claim_has_single_owner():
     for thread in threads:
         thread.join()
     assert sum(results) == 1
+
+
+def test_non_finite_ttl_is_rejected():
+    import math
+
+    for ttl in (math.nan, math.inf, -math.inf):
+        with pytest.raises(ValueError):
+            IdempotencyRegistry(capacity=1, ttl=ttl)
