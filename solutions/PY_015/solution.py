@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from typing import ClassVar
 
 
 @dataclass(frozen=True)
@@ -35,7 +36,7 @@ def tokenize(source: str) -> list[Token]:
 
 
 class Parser:
-    _binding = {"+": 10, "-": 10, "*": 20}
+    _binding: ClassVar[dict[str, int]] = {"+": 10, "-": 10, "*": 20}
 
     def __init__(self, source: str):
         self.tokens = tokenize(source)
