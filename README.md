@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**13 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**18 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -71,6 +71,12 @@ Beginner exercises are outside the scope of this collection. The planned mix per
 | PY-011 | Optimistic concurrency control with SQLite | [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [RU](challenges/11-databases/PY-011.ru.md) · [Code](solutions/PY_011/solution.py) · [Tests](tests/test_py011.py) |
 | PY-012 | Cross-platform archive path traversal defense | [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [RU](challenges/12-security/PY-012.ru.md) · [Code](solutions/PY_012/solution.py) · [Tests](tests/test_py012.py) |
 | PY-013 | Deterministic fault injection for recovery testing | [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [RU](challenges/13-testing/PY-013.ru.md) · [Code](solutions/PY_013/solution.py) · [Tests](tests/test_py013.py) |
+
+| PY-014 | Bounded idempotency-key registry with atomic claims | [EN](challenges/10-distributed-systems/PY-014.en.md) · [FA](challenges/10-distributed-systems/PY-014.fa.md) · [RU](challenges/10-distributed-systems/PY-014.ru.md) · [Code](solutions/PY_014/solution.py) · [Tests](tests/test_py014.py) |
+| PY-015 | Pratt parser with explicit precedence and source positions | [EN](challenges/15-compiler-tooling/PY-015.en.md) · [FA](challenges/15-compiler-tooling/PY-015.fa.md) · [RU](challenges/15-compiler-tooling/PY-015.ru.md) · [Code](solutions/PY_015/solution.py) · [Tests](tests/test_py015.py) |
+| PY-016 | Streaming quantile estimation with the P² algorithm | [EN](challenges/14-data-science/PY-016.en.md) · [FA](challenges/14-data-science/PY-016.fa.md) · [RU](challenges/14-data-science/PY-016.ru.md) · [Code](solutions/PY_016/solution.py) · [Tests](tests/test_py016.py) |
+| PY-017 | Weak identity map with ABA-safe object lifetime | [EN](challenges/01-python-internals/PY-017.en.md) · [FA](challenges/01-python-internals/PY-017.fa.md) · [RU](challenges/01-python-internals/PY-017.ru.md) · [Code](solutions/PY_017/solution.py) · [Tests](tests/test_py017.py) |
+| PY-018 | Descriptor dependency graph with cycle detection | [EN](challenges/02-oop/PY-018.en.md) · [FA](challenges/02-oop/PY-018.fa.md) · [RU](challenges/02-oop/PY-018.ru.md) · [Code](solutions/PY_018/solution.py) · [Tests](tests/test_py018.py) |
 
 ## Development setup
 
