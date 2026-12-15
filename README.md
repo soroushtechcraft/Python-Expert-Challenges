@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**18 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**23 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -106,3 +106,9 @@ Correctness comes before optimization. Tests should cover ordinary input, bounda
 - [Contributing](CONTRIBUTING.md)
 
 MIT License.
+
+| PY-019 | Stable K-Way Merge for Sorted Streams | [EN](challenges/04-algorithms/PY-019.en.md) · [FA](challenges/04-algorithms/PY-019.fa.md) · [RU](challenges/04-algorithms/PY-019.ru.md) · [Code](solutions/PY_019/solution.py) · [Tests](tests/test_py019.py) |
+| PY-020 | Bounded Async Map with Ordered Results | [EN](challenges/06-asyncio/PY-020.en.md) · [FA](challenges/06-asyncio/PY-020.fa.md) · [RU](challenges/06-asyncio/PY-020.ru.md) · [Code](solutions/PY_020/solution.py) · [Tests](tests/test_py020.py) |
+| PY-021 | Symlink-Aware Filesystem Containment | [EN](challenges/12-security/PY-021.en.md) · [FA](challenges/12-security/PY-021.fa.md) · [RU](challenges/12-security/PY-021.ru.md) · [Code](solutions/PY_021/solution.py) · [Tests](tests/test_py021.py) |
+| PY-022 | Transactional SQLite Lease Queue | [EN](challenges/11-databases/PY-022.en.md) · [FA](challenges/11-databases/PY-022.fa.md) · [RU](challenges/11-databases/PY-022.ru.md) · [Code](solutions/PY_022/solution.py) · [Tests](tests/test_py022.py) |
+| PY-023 | Deterministic Circuit Breaker State Machine | [EN](challenges/13-testing/PY-023.en.md) · [FA](challenges/13-testing/PY-023.fa.md) · [RU](challenges/13-testing/PY-023.ru.md) · [Code](solutions/PY_023/solution.py) · [Tests](tests/test_py023.py) |
