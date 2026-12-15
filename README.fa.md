@@ -23,7 +23,7 @@
 
 ## وضعیت انتشار
 
-**تا این لحظه ۱۸ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**تا این لحظه ۲۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
 
 ## سرفصل‌ها
 
@@ -114,3 +114,9 @@ pytest تست‌ها را اجرا می‌کند، pytest-asyncio برای تس�
 - [راهنمای مشارکت](CONTRIBUTING.md)
 
 مجوز پروژه MIT است.
+
+| PY-019 | ادغام پایدار K-راهه برای جریان‌های مرتب | [فارسی](challenges/04-algorithms/PY-019.fa.md) · [English](challenges/04-algorithms/PY-019.en.md) · [Русский](challenges/04-algorithms/PY-019.ru.md) · [کد](solutions/PY_019/solution.py) · [تست](tests/test_py019.py) |
+| PY-020 | اجرای Async محدود با حفظ ترتیب خروجی | [فارسی](challenges/06-asyncio/PY-020.fa.md) · [English](challenges/06-asyncio/PY-020.en.md) · [Русский](challenges/06-asyncio/PY-020.ru.md) · [کد](solutions/PY_020/solution.py) · [تست](tests/test_py020.py) |
+| PY-021 | محدودسازی مسیر فایل‌سیستم با آگاهی از Symlink | [فارسی](challenges/12-security/PY-021.fa.md) · [English](challenges/12-security/PY-021.en.md) · [Русский](challenges/12-security/PY-021.ru.md) · [کد](solutions/PY_021/solution.py) · [تست](tests/test_py021.py) |
+| PY-022 | صف Lease تراکنشی با SQLite | [فارسی](challenges/11-databases/PY-022.fa.md) · [English](challenges/11-databases/PY-022.en.md) · [Русский](challenges/11-databases/PY-022.ru.md) · [کد](solutions/PY_022/solution.py) · [تست](tests/test_py022.py) |
+| PY-023 | ماشین حالت Circuit Breaker قطعی و آزمون‌پذیر | [فارسی](challenges/13-testing/PY-023.fa.md) · [English](challenges/13-testing/PY-023.en.md) · [Русский](challenges/13-testing/PY-023.ru.md) · [کد](solutions/PY_023/solution.py) · [تست](tests/test_py023.py) |
