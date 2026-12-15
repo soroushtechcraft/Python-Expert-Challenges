@@ -23,7 +23,7 @@
 
 ## Статус публикации
 
-**Опубликовано 18 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Опубликовано 23 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
 
 ## Учебная программа
 
@@ -106,3 +106,9 @@ pytest запускает тесты, pytest-asyncio используется д
 - [Участие в проекте](CONTRIBUTING.md)
 
 Лицензия MIT.
+
+| PY-019 | Стабильное K-way слияние отсортированных потоков | [RU](challenges/04-algorithms/PY-019.ru.md) · [EN](challenges/04-algorithms/PY-019.en.md) · [FA](challenges/04-algorithms/PY-019.fa.md) · [Код](solutions/PY_019/solution.py) · [Тесты](tests/test_py019.py) |
+| PY-020 | Ограниченный Async Map с сохранением порядка | [RU](challenges/06-asyncio/PY-020.ru.md) · [EN](challenges/06-asyncio/PY-020.en.md) · [FA](challenges/06-asyncio/PY-020.fa.md) · [Код](solutions/PY_020/solution.py) · [Тесты](tests/test_py020.py) |
+| PY-021 | Ограничение путей с учётом символических ссылок | [RU](challenges/12-security/PY-021.ru.md) · [EN](challenges/12-security/PY-021.en.md) · [FA](challenges/12-security/PY-021.fa.md) · [Код](solutions/PY_021/solution.py) · [Тесты](tests/test_py021.py) |
+| PY-022 | Транзакционная очередь аренды задач SQLite | [RU](challenges/11-databases/PY-022.ru.md) · [EN](challenges/11-databases/PY-022.en.md) · [FA](challenges/11-databases/PY-022.fa.md) · [Код](solutions/PY_022/solution.py) · [Тесты](tests/test_py022.py) |
+| PY-023 | Детерминированный автомат Circuit Breaker | [RU](challenges/13-testing/PY-023.ru.md) · [EN](challenges/13-testing/PY-023.en.md) · [FA](challenges/13-testing/PY-023.fa.md) · [Код](solutions/PY_023/solution.py) · [Тесты](tests/test_py023.py) |
