@@ -1,22 +1,22 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **18 of 300 challenges are currently complete.**
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **23 of 300 challenges are currently complete.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
 | 01 | Python Internals | 20 | 2 |
 | 02 | OOP, Metaclasses & Descriptors | 20 | 2 |
 | 03 | Functional Programming & Decorators | 20 | 1 |
-| 04 | Algorithms & Advanced Data Structures | 20 | 1 |
+| 04 | Algorithms & Advanced Data Structures | 20 | 2 |
 | 05 | Concurrency, Threading & Multiprocessing | 20 | 1 |
-| 06 | Asyncio & Event-Driven Programming | 20 | 1 |
+| 06 | Asyncio & Event-Driven Programming | 20 | 2 |
 | 07 | Memory Management & Performance | 20 | 1 |
 | 08 | Design Patterns & Software Architecture | 20 | 1 |
 | 09 | Networking & Socket Programming | 20 | 1 |
 | 10 | APIs, Distributed Systems & Microservices | 20 | 1 |
-| 11 | Database Engineering & Optimization | 20 | 1 |
-| 12 | Security Engineering & Secure Coding | 20 | 1 |
-| 13 | Testing, Debugging & Reliability | 20 | 1 |
+| 11 | Database Engineering & Optimization | 20 | 2 |
+| 12 | Security Engineering & Secure Coding | 20 | 2 |
+| 13 | Testing, Debugging & Reliability | 20 | 2 |
 | 14 | Data Engineering & Scientific Computing | 20 | 2 |
 | 15 | Compiler Design, Interpreters & Python Tooling | 20 | 1 |
 
@@ -42,3 +42,9 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 - [PY-016 — Streaming Quantile Estimation with the P² Algorithm](14-data-science/PY-016.en.md) — Expert · [FA](14-data-science/PY-016.fa.md) · [RU](14-data-science/PY-016.ru.md) · [Code](../solutions/PY_016/solution.py) · [Tests](../tests/test_py016.py)
 - [PY-017 — Weak Identity Map with ABA-Safe Object Lifetime](01-python-internals/PY-017.en.md) — Master · [FA](01-python-internals/PY-017.fa.md) · [RU](01-python-internals/PY-017.ru.md) · [Code](../solutions/PY_017/solution.py) · [Tests](../tests/test_py017.py)
 - [PY-018 — Descriptor Dependency Graph with Cycle Detection](02-oop/PY-018.en.md) — Research · [FA](02-oop/PY-018.fa.md) · [RU](02-oop/PY-018.ru.md) · [Code](../solutions/PY_018/solution.py) · [Tests](../tests/test_py018.py)
+
+- [PY-019 — Stable K-Way Merge for Sorted Streams](04-algorithms/PY-019.en.md) — Advanced · [FA](04-algorithms/PY-019.fa.md) · [RU](04-algorithms/PY-019.ru.md) · [Code](../solutions/PY_019/solution.py) · [Tests](../tests/test_py019.py)
+- [PY-020 — Bounded Async Map with Ordered Results](06-asyncio/PY-020.en.md) — Expert · [FA](06-asyncio/PY-020.fa.md) · [RU](06-asyncio/PY-020.ru.md) · [Code](../solutions/PY_020/solution.py) · [Tests](../tests/test_py020.py)
+- [PY-021 — Symlink-Aware Filesystem Containment](12-security/PY-021.en.md) — Master · [FA](12-security/PY-021.fa.md) · [RU](12-security/PY-021.ru.md) · [Code](../solutions/PY_021/solution.py) · [Tests](../tests/test_py021.py)
+- [PY-022 — Transactional SQLite Lease Queue](11-databases/PY-022.en.md) — Expert · [FA](11-databases/PY-022.fa.md) · [RU](11-databases/PY-022.ru.md) · [Code](../solutions/PY_022/solution.py) · [Tests](../tests/test_py022.py)
+- [PY-023 — Deterministic Circuit Breaker State Machine](13-testing/PY-023.en.md) — Research · [FA](13-testing/PY-023.fa.md) · [RU](13-testing/PY-023.ru.md) · [Code](../solutions/PY_023/solution.py) · [Tests](../tests/test_py023.py)
