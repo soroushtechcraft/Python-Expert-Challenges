@@ -1,5 +1,7 @@
 import pytest
+
 from solutions.PY_019.solution import merge_sorted
+
 
 def test_merge_stable():
  assert list(merge_sorted([[(1,'a'),(2,'b')],[(1,'c'),(3,'d')]],key=lambda x:x[0]))==[(1,'a'),(1,'c'),(2,'b'),(3,'d')]
