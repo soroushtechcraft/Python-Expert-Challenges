@@ -1,5 +1,9 @@
-import asyncio, pytest
+import asyncio
+
+import pytest
+
 from solutions.PY_020.solution import bounded_map
+
 
 @pytest.mark.asyncio
 async def test_order_and_limit():
