@@ -1,5 +1,6 @@
 import sqlite3
 
+
 class LeaseQueue:
     def __init__(self,path):
         self.db=sqlite3.connect(path,isolation_level=None,timeout=5)
