@@ -1,5 +1,8 @@
 import pytest
-from solutions.PY_023.solution import CircuitBreaker,CircuitOpen,State
+
+from solutions.PY_023.solution import CircuitBreaker, CircuitOpen, State
+
+
 class Clock:
  now=0.0
  def __call__(self): return self.now
