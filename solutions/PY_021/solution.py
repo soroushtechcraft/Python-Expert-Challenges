@@ -1,5 +1,6 @@
 from pathlib import Path
 
+
 def contained_path(root, relative):
     base=Path(root).resolve(strict=True); candidate=Path(relative)
     if candidate.is_absolute(): raise ValueError("absolute paths are forbidden")
