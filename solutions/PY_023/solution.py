@@ -1,5 +1,8 @@
 from enum import Enum, auto
+
 from threading import Lock
+
+
 class State(Enum): CLOSED=auto(); OPEN=auto(); HALF_OPEN=auto()
 class CircuitOpen(RuntimeError): pass
 class CircuitBreaker:
