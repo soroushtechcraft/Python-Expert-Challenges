@@ -1,5 +1,7 @@
 import pytest
+
 from solutions.PY_022.solution import LeaseQueue
+
 
 def test_claim_expiry(tmp_path):
  q=LeaseQueue(tmp_path/'q.db')
