@@ -1,6 +1,8 @@
 # 100 Additional Python Expert Exercises (PY-024–PY-123)
 
-This file adds 100 distinct exercise specifications to the curriculum. These are **problem briefs**, not yet counted as completed challenges. The published count must only increase after each exercise has English, Persian, and Russian guides, a standalone Python reference implementation, automated tests, complexity analysis, and passing CI.
+This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024, PY-025, and PY-026 are now fully implemented**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
+
+Completed: [PY-024](01-python-internals/PY-024.en.md) · [PY-025](02-oop/PY-025.en.md) · [PY-026](01-python-internals/PY-026.en.md).
 
 Each brief must be developed to the repository's existing standard: precise API and input/output contract; assumptions and invariants; at least two approaches with trade-offs; complete Python 3.11+ solution; tests for normal, boundary, invalid, and failure cases; complexity; operational limitations; and extension questions. Concurrency and asyncio tasks must cover cancellation and cleanup. Security-related work must document its threat model and residual risks.
 
@@ -109,4 +111,4 @@ Each brief must be developed to the repository's existing standard: precise API 
 
 ## Publication rule
 
-Do not mark these briefs as implemented or tested until their code and tests exist and CI passes. The completed count in the main README and [challenge catalog](README.md) remains unchanged until then.
+Only PY-024, PY-025, and PY-026 are currently implemented from this bank. Do not mark PY-027–PY-123 as implemented or tested until their trilingual guides, code, tests, and CI pass. The main README and [challenge catalog](README.md) count only verified completed challenges.
