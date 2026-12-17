@@ -1,5 +1,6 @@
 """Reference implementations for PY-027 through PY-030."""
 from __future__ import annotations
+
 import inspect
 import threading
 import weakref
@@ -94,5 +95,5 @@ def validate_signature(function: F) -> F:
         bound = signature.bind(*args, **kwargs)
         bound.apply_defaults()
         return function(*bound.args, **bound.kwargs)
-    setattr(wrapper, "__validated_signature__", signature)
+    wrapper.__validated_signature__ = signature
     return cast(F, wrapper)
