@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**25 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**26 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -122,3 +122,5 @@ MIT License.
 
 | PY-024 | Per-instance cached descriptor with explicit invalidation | [EN](challenges/01-python-internals/PY-024.en.md) · [FA](challenges/01-python-internals/PY-024.fa.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [Code](solutions/PY_024/solution.py) · [Tests](tests/test_py024.py) |
 | PY-025 | Metaclass for inherited public API collision validation | [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [RU](challenges/02-oop/PY-025.ru.md) · [Code](solutions/PY_025/solution.py) · [Tests](tests/test_py025.py) |
+
+| PY-026 | Immutable class metadata with inheritance-safe merging | [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [Code](solutions/PY_026/solution.py) · [Tests](tests/test_py026.py) |
