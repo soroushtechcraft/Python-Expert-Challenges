@@ -23,7 +23,7 @@
 
 ## Статус публикации
 
-**Опубликовано 25 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Опубликовано 26 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
 
 ## Учебная программа
 
@@ -122,3 +122,5 @@ pytest запускает тесты, pytest-asyncio используется д
 
 | PY-024 | Кэшируемый дескриптор с инвалидацией для каждого экземпляра | [RU](challenges/01-python-internals/PY-024.ru.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [FA](challenges/01-python-internals/PY-024.fa.md) · [Код](solutions/PY_024/solution.py) · [Тесты](tests/test_py024.py) |
 | PY-025 | Метакласс для проверки конфликтов публичного API при наследовании | [RU](challenges/02-oop/PY-025.ru.md) · [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [Код](solutions/PY_025/solution.py) · [Тесты](tests/test_py025.py) |
+
+| PY-026 | Неизменяемые метаданные класса с безопасным слиянием | [RU](challenges/01-python-internals/PY-026.ru.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [Код](solutions/PY_026/solution.py) · [Тесты](tests/test_py026.py) |
