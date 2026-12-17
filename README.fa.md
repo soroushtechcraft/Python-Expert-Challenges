@@ -23,7 +23,7 @@
 
 ## وضعیت انتشار
 
-**۲۵ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**۲۶ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
 
 ## سرفصل‌ها
 
@@ -130,3 +130,5 @@ pytest تست‌ها را اجرا می‌کند، pytest-asyncio برای تس�
 
 | PY-024 | Descriptor کش‌شوندهٔ مستقل با امکان ابطال | [فارسی](challenges/01-python-internals/PY-024.fa.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [کد](solutions/PY_024/solution.py) · [تست](tests/test_py024.py) |
 | PY-025 | متاکلاس اعتبارسنج تداخل API عمومی در وراثت | [فارسی](challenges/02-oop/PY-025.fa.md) · [EN](challenges/02-oop/PY-025.en.md) · [RU](challenges/02-oop/PY-025.ru.md) · [کد](solutions/PY_025/solution.py) · [تست](tests/test_py025.py) |
+
+| PY-026 | ادغام امن فرادادهٔ تغییرناپذیر در وراثت | [فارسی](challenges/01-python-internals/PY-026.fa.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [کد](solutions/PY_026/solution.py) · [تست](tests/test_py026.py) |
