@@ -1,10 +1,10 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **25 of 300 challenges are currently complete.**
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **26 of 300 challenges are currently complete.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
-| 01 | Python Internals | 20 | 3 |
+| 01 | Python Internals | 20 | 4 |
 | 02 | OOP, Metaclasses & Descriptors | 20 | 3 |
 | 03 | Functional Programming & Decorators | 20 | 1 |
 | 04 | Algorithms & Advanced Data Structures | 20 | 2 |
@@ -59,3 +59,5 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 
 - [PY-024 — Per-Instance Cached Descriptor with Explicit Invalidation](01-python-internals/PY-024.en.md) — [FA](01-python-internals/PY-024.fa.md) · [RU](01-python-internals/PY-024.ru.md) · [Code](../solutions/PY_024/solution.py) · [Tests](../tests/test_py024.py)
 - [PY-025 — Metaclass for Explicitly Resolving Inherited API Collisions](02-oop/PY-025.en.md) — [FA](02-oop/PY-025.fa.md) · [RU](02-oop/PY-025.ru.md) · [Code](../solutions/PY_025/solution.py) · [Tests](../tests/test_py025.py)
+
+- [PY-026 — Immutable Class Metadata with Inheritance-Safe Merging](01-python-internals/PY-026.en.md) — [FA](01-python-internals/PY-026.fa.md) · [RU](01-python-internals/PY-026.ru.md) · [Code](../solutions/PY_026/solution.py) · [Tests](../tests/test_py026.py)
