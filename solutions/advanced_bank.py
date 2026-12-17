@@ -8,7 +8,6 @@ from functools import wraps
 from typing import Any, TypeVar, cast
 T = TypeVar("T")
 F = TypeVar("F", bound=Callable[..., Any])
-
 class WeakObserverRegistry:
     """Weakly retain callbacks; dispatch from a stable snapshot."""
     def __init__(self) -> None:
@@ -39,7 +38,6 @@ class WeakObserverRegistry:
     def __len__(self) -> int:
         self._callbacks[:] = [ref for ref in self._callbacks if ref() is not None]
         return len(self._callbacks)
-
 class ConfigView(Mapping[str, Any]):
     """Read-only nested mapping with independent copy-on-write overrides."""
     def __init__(self, base: Mapping[str, Any], overrides: Mapping[str, Any] | None = None):
@@ -67,7 +65,6 @@ class ConfigView(Mapping[str, Any]):
             value = self[key]
             result[key] = value.to_dict() if isinstance(value, ConfigView) else value
         return result
-
 class LazyValue:
     """Thread-safe one-time initializer; failed initialization remains retryable."""
     def __init__(self, loader: Callable[[], T]) -> None:
@@ -89,7 +86,6 @@ class LazyValue:
     @property
     def initialized(self) -> bool:
         return self._ready
-
 def validate_signature(function: F) -> F:
     """Validate argument binding before calling a function."""
     signature = inspect.signature(function)
