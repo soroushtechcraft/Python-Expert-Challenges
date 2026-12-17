@@ -128,6 +128,8 @@ pytest تست‌ها را اجرا می‌کند، pytest-asyncio برای تس�
 
 ## Newly completed challenges
 
+| ID | Topic | Materials |
+|---|---|---|
 | PY-024 | Descriptor کش‌شوندهٔ مستقل با امکان ابطال | [فارسی](challenges/01-python-internals/PY-024.fa.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [کد](solutions/PY_024/solution.py) · [تست](tests/test_py024.py) |
 | PY-025 | متاکلاس اعتبارسنج تداخل API عمومی در وراثت | [فارسی](challenges/02-oop/PY-025.fa.md) · [EN](challenges/02-oop/PY-025.en.md) · [RU](challenges/02-oop/PY-025.ru.md) · [کد](solutions/PY_025/solution.py) · [تست](tests/test_py025.py) |
 
