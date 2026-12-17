@@ -2,8 +2,15 @@ import gc
 import inspect
 import threading
 import time
+
 import pytest
-from solutions.advanced_bank import ConfigView, LazyValue, WeakObserverRegistry, validate_signature
+
+from solutions.advanced_bank import (
+    ConfigView,
+    LazyValue,
+    WeakObserverRegistry,
+    validate_signature,
+)
 
 def test_py027_weak_bound_method_lifetime() -> None:
     registry = WeakObserverRegistry()
