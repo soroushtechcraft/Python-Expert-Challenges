@@ -7,6 +7,8 @@ import weakref
 from collections.abc import Callable, Iterator, Mapping
 from functools import wraps
 from typing import Any, TypeVar, cast
+
+
 T = TypeVar("T")
 F = TypeVar("F", bound=Callable[..., Any])
 class WeakObserverRegistry:
