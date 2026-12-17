@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 import math
+from collections.abc import Callable
 from enum import Enum, auto
 from threading import Lock
-from typing import Callable, TypeVar
+from typing import TypeVar
 
 T = TypeVar("T")
 
