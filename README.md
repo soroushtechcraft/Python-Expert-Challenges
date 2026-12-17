@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**26 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**30 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -126,3 +126,7 @@ MIT License.
 | PY-025 | Metaclass for inherited public API collision validation | [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [RU](challenges/02-oop/PY-025.ru.md) · [Code](solutions/PY_025/solution.py) · [Tests](tests/test_py025.py) |
 
 | PY-026 | Immutable class metadata with inheritance-safe merging | [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [Code](solutions/PY_026/solution.py) · [Tests](tests/test_py026.py) |
+
+## PY-027–PY-030
+
+| PY-027–PY-030 | Weak observer registry, copy-on-write config, thread-safe lazy loader, signature validation | [EN](challenges/01-python-internals/PY-027-030.en.md) · [FA](challenges/01-python-internals/PY-027-030.fa.md) · [RU](challenges/01-python-internals/PY-027-030.ru.md) · [Code](solutions/advanced_bank.py) · [Tests](tests/test_advanced_bank.py) |
