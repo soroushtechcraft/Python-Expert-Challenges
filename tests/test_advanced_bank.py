@@ -38,8 +38,12 @@ def test_py027_mutation_during_notification() -> None:
     assert calls == ["first", "second", "second"]
 
 def test_py027_rejects_non_weakrefable_callback() -> None:
+    class NonWeakCallable:
+        __slots__ = ()
+        def __call__(self) -> None:
+            pass
     with pytest.raises(TypeError, match="weak references"):
-        WeakObserverRegistry().subscribe(len)
+        WeakObserverRegistry().subscribe(NonWeakCallable())
 
 def test_py028_nested_overrides_preserve_source() -> None:
     source = {"db": {"host": "localhost", "port": 5432}, "debug": False}
