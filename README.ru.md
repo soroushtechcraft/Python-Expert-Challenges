@@ -71,12 +71,20 @@
 | PY-011 | Оптимистическое управление конкурентностью в SQLite | [RU](challenges/11-databases/PY-011.ru.md) · [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [Код](solutions/PY_011/solution.py) · [Тесты](tests/test_py011.py) |
 | PY-012 | Межплатформенная защита от Path Traversal в архивах | [RU](challenges/12-security/PY-012.ru.md) · [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [Код](solutions/PY_012/solution.py) · [Тесты](tests/test_py012.py) |
 | PY-013 | Детерминированное внедрение отказов для тестирования восстановления | [RU](challenges/13-testing/PY-013.ru.md) · [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [Код](solutions/PY_013/solution.py) · [Тесты](tests/test_py013.py) |
-
 | PY-014 | Ограниченный реестр ключей идемпотентности с атомарным захватом | [RU](challenges/10-distributed-systems/PY-014.ru.md) · [EN](challenges/10-distributed-systems/PY-014.en.md) · [FA](challenges/10-distributed-systems/PY-014.fa.md) · [Код](solutions/PY_014/solution.py) · [Тесты](tests/test_py014.py) |
 | PY-015 | Парсер Pratt с явным приоритетом и позициями в исходном тексте | [RU](challenges/15-compiler-tooling/PY-015.ru.md) · [EN](challenges/15-compiler-tooling/PY-015.en.md) · [FA](challenges/15-compiler-tooling/PY-015.fa.md) · [Код](solutions/PY_015/solution.py) · [Тесты](tests/test_py015.py) |
 | PY-016 | Поточная оценка квантиля алгоритмом P² | [RU](challenges/14-data-science/PY-016.ru.md) · [EN](challenges/14-data-science/PY-016.en.md) · [FA](challenges/14-data-science/PY-016.fa.md) · [Код](solutions/PY_016/solution.py) · [Тесты](tests/test_py016.py) |
 | PY-017 | Слабая карта идентичности с защитой от ABA | [RU](challenges/01-python-internals/PY-017.ru.md) · [EN](challenges/01-python-internals/PY-017.en.md) · [FA](challenges/01-python-internals/PY-017.fa.md) · [Код](solutions/PY_017/solution.py) · [Тесты](tests/test_py017.py) |
 | PY-018 | Граф зависимостей дескрипторов с обнаружением циклов | [RU](challenges/02-oop/PY-018.ru.md) · [EN](challenges/02-oop/PY-018.en.md) · [FA](challenges/02-oop/PY-018.fa.md) · [Код](solutions/PY_018/solution.py) · [Тесты](tests/test_py018.py) |
+| PY-019 | Стабильное K-way слияние отсортированных потоков | [RU](challenges/04-algorithms/PY-019.ru.md) · [EN](challenges/04-algorithms/PY-019.en.md) · [FA](challenges/04-algorithms/PY-019.fa.md) · [Код](solutions/PY_019/solution.py) · [Тесты](tests/test_py019.py) |
+| PY-020 | Ограниченный Async Map с сохранением порядка | [RU](challenges/06-asyncio/PY-020.ru.md) · [EN](challenges/06-asyncio/PY-020.en.md) · [FA](challenges/06-asyncio/PY-020.fa.md) · [Код](solutions/PY_020/solution.py) · [Тесты](tests/test_py020.py) |
+| PY-021 | Ограничение путей с учётом символических ссылок | [RU](challenges/12-security/PY-021.ru.md) · [EN](challenges/12-security/PY-021.en.md) · [FA](challenges/12-security/PY-021.fa.md) · [Код](solutions/PY_021/solution.py) · [Тесты](tests/test_py021.py) |
+| PY-022 | Транзакционная очередь аренды задач SQLite | [RU](challenges/11-databases/PY-022.ru.md) · [EN](challenges/11-databases/PY-022.en.md) · [FA](challenges/11-databases/PY-022.fa.md) · [Код](solutions/PY_022/solution.py) · [Тесты](tests/test_py022.py) |
+| PY-023 | Детерминированный автомат Circuit Breaker | [RU](challenges/13-testing/PY-023.ru.md) · [EN](challenges/13-testing/PY-023.en.md) · [FA](challenges/13-testing/PY-023.fa.md) · [Код](solutions/PY_023/solution.py) · [Тесты](tests/test_py023.py) |
+| PY-024 | Кэшируемый дескриптор с инвалидацией для каждого экземпляра | [RU](challenges/01-python-internals/PY-024.ru.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [FA](challenges/01-python-internals/PY-024.fa.md) · [Код](solutions/PY_024/solution.py) · [Тесты](tests/test_py024.py) |
+| PY-025 | Метакласс для проверки конфликтов публичного API при наследовании | [RU](challenges/02-oop/PY-025.ru.md) · [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [Код](solutions/PY_025/solution.py) · [Тесты](tests/test_py025.py) |
+| PY-026 | Неизменяемые метаданные класса с безопасным слиянием | [RU](challenges/01-python-internals/PY-026.ru.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [Код](solutions/PY_026/solution.py) · [Тесты](tests/test_py026.py) |
+| PY-027–PY-030 | Слабые наблюдатели, Copy-on-Write конфигурация, потокобезопасная ленивая загрузка и проверка сигнатур | [RU](challenges/01-python-internals/PY-027-030.ru.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [FA](challenges/01-python-internals/PY-027-030.fa.md) · [Код](solutions/advanced_bank.py) · [Тесты](tests/test_advanced_bank.py) |
 
 ## Настройка окружения
 
@@ -107,26 +115,7 @@ pytest запускает тесты, pytest-asyncio используется д
 
 Лицензия MIT.
 
-| PY-019 | Стабильное K-way слияние отсортированных потоков | [RU](challenges/04-algorithms/PY-019.ru.md) · [EN](challenges/04-algorithms/PY-019.en.md) · [FA](challenges/04-algorithms/PY-019.fa.md) · [Код](solutions/PY_019/solution.py) · [Тесты](tests/test_py019.py) |
-| PY-020 | Ограниченный Async Map с сохранением порядка | [RU](challenges/06-asyncio/PY-020.ru.md) · [EN](challenges/06-asyncio/PY-020.en.md) · [FA](challenges/06-asyncio/PY-020.fa.md) · [Код](solutions/PY_020/solution.py) · [Тесты](tests/test_py020.py) |
-| PY-021 | Ограничение путей с учётом символических ссылок | [RU](challenges/12-security/PY-021.ru.md) · [EN](challenges/12-security/PY-021.en.md) · [FA](challenges/12-security/PY-021.fa.md) · [Код](solutions/PY_021/solution.py) · [Тесты](tests/test_py021.py) |
-| PY-022 | Транзакционная очередь аренды задач SQLite | [RU](challenges/11-databases/PY-022.ru.md) · [EN](challenges/11-databases/PY-022.en.md) · [FA](challenges/11-databases/PY-022.fa.md) · [Код](solutions/PY_022/solution.py) · [Тесты](tests/test_py022.py) |
-| PY-023 | Детерминированный автомат Circuit Breaker | [RU](challenges/13-testing/PY-023.ru.md) · [EN](challenges/13-testing/PY-023.en.md) · [FA](challenges/13-testing/PY-023.fa.md) · [Код](solutions/PY_023/solution.py) · [Тесты](tests/test_py023.py) |
 
 ## Банк из 100 новых задач
 
 100 постановок PY-024–PY-123 собраны в [банке из 100 задач](challenges/EXERCISE-BANK-100.md). Они не входят в число завершённых, пока не будут добавлены руководства на трёх языках, код, тесты и успешный CI.
-
-
-## Newly completed challenges
-
-| ID | Topic | Materials |
-|---|---|---|
-| PY-024 | Кэшируемый дескриптор с инвалидацией для каждого экземпляра | [RU](challenges/01-python-internals/PY-024.ru.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [FA](challenges/01-python-internals/PY-024.fa.md) · [Код](solutions/PY_024/solution.py) · [Тесты](tests/test_py024.py) |
-| PY-025 | Метакласс для проверки конфликтов публичного API при наследовании | [RU](challenges/02-oop/PY-025.ru.md) · [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [Код](solutions/PY_025/solution.py) · [Тесты](tests/test_py025.py) |
-
-| PY-026 | Неизменяемые метаданные класса с безопасным слиянием | [RU](challenges/01-python-internals/PY-026.ru.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [Код](solutions/PY_026/solution.py) · [Тесты](tests/test_py026.py) |
-
-## PY-027–PY-030
-
-| PY-027–PY-030 | Слабые наблюдатели, Copy-on-Write конфигурация, потокобезопасная ленивая загрузка и проверка сигнатур | [RU](challenges/01-python-internals/PY-027-030.ru.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [FA](challenges/01-python-internals/PY-027-030.fa.md) · [Код](solutions/advanced_bank.py) · [Тесты](tests/test_advanced_bank.py) |
