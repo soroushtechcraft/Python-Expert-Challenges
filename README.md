@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**23 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**25 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -116,3 +116,9 @@ MIT License.
 ## Additional exercise bank
 
 100 new exercise briefs, PY-024–PY-123, are available in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). They are not counted as completed until trilingual guides, implementations, tests, and CI checks are in place.
+
+
+## Newly completed challenges
+
+| PY-024 | Per-instance cached descriptor with explicit invalidation | [EN](challenges/01-python-internals/PY-024.en.md) · [FA](challenges/01-python-internals/PY-024.fa.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [Code](solutions/PY_024/solution.py) · [Tests](tests/test_py024.py) |
+| PY-025 | Metaclass for inherited public API collision validation | [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [RU](challenges/02-oop/PY-025.ru.md) · [Code](solutions/PY_025/solution.py) · [Tests](tests/test_py025.py) |
