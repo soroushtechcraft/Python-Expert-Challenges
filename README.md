@@ -8,11 +8,18 @@ The point is to understand the engineering decisions behind the code—not just 
 
 **Languages:** [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
 
-## New exercise backlog
+## Getting started
 
-100 additional exercise briefs have been added as **PY-024–PY-123**. They cover Python internals, algorithms, functional programming, concurrency, asyncio, performance, architecture, networking, distributed systems, and databases. They are design briefs, not yet counted as completed challenges: each must receive its trilingual guide, reference implementation, automated tests, and passing CI before the published count changes.
+If you are new to the repository, begin with the [Persian learning guide](docs/learning-guide.fa.md). For each challenge, try this sequence:
 
-[Open the 100-exercise bank](challenges/EXERCISE-BANK-100.md).
+1. Read the requirements and write down what the function or component must guarantee.
+2. Identify assumptions, edge cases, and invariants before opening the solution.
+3. Sketch at least one alternative design and consider where it would fail.
+4. Implement your own version, then compare it with the reference.
+5. Run the tests and add cases that reflect questions you still have.
+6. Check the complexity and the limitations that matter outside a test environment.
+
+If you teach Python, you can give students the problem statement first and keep the reference implementation for the later review.
 
 ## Publication status
 
@@ -38,17 +45,74 @@ The plan covers 15 areas, with 20 challenges in each:
 14. Data Engineering & Scientific Computing
 15. Compiler Design, Interpreters & Python Tooling
 
+## Difficulty levels
+
+- **Advanced:** several advanced concepts under explicit constraints.
+- **Expert:** correctness depends on invariants, failure handling, concurrency, or resource management.
+- **Master:** system-level design with careful trade-off analysis.
+- **Research:** an open or experimental problem with a reproducible method.
+
+Beginner exercises are outside the scope of this collection. The planned mix per domain is 5 Advanced, 7 Expert, 5 Master, and 3 Research challenges.
+
+## Published challenges
+
+| ID | Topic | Materials |
+|---|---|---|
+| PY-001 | Async priority queue with starvation resistance | [Problem and walkthrough](challenges/06-asyncio/PY-001.md) · [Code](solutions/PY_001/solution.py) · [Tests](tests/test_py001.py) |
+| PY-002 | Thread-safe TTL cache with single-flight loading | [Problem and walkthrough](challenges/07-memory-performance/PY-002.md) · [Code](solutions/PY_002/solution.py) · [Tests](tests/test_py002.py) |
+| PY-003 | Validated descriptor with per-instance defaults | [EN](challenges/01-python-internals/PY-003.en.md) · [FA](challenges/01-python-internals/PY-003.fa.md) · [RU](challenges/01-python-internals/PY-003.ru.md) · [Code](solutions/PY_003/solution.py) · [Tests](tests/test_py003.py) |
+| PY-004 | Stable, deterministic topological ordering | [EN](challenges/04-algorithms/PY-004.en.md) · [FA](challenges/04-algorithms/PY-004.fa.md) · [RU](challenges/04-algorithms/PY-004.ru.md) · [Code](solutions/PY_004/solution.py) · [Tests](tests/test_py004.py) |
+| PY-005 | Pure exponential retry schedule with bounded jitter | [EN](challenges/03-functional/PY-005.en.md) · [FA](challenges/03-functional/PY-005.fa.md) · [RU](challenges/03-functional/PY-005.ru.md) · [Code](solutions/PY_005/solution.py) · [Tests](tests/test_py005.py) |
+| PY-006 | Linearizable one-shot result cell | [EN](challenges/05-concurrency/PY-006.en.md) · [FA](challenges/05-concurrency/PY-006.fa.md) · [RU](challenges/05-concurrency/PY-006.ru.md) · [Code](solutions/PY_006/solution.py) · [Tests](tests/test_py006.py) |
+| PY-007 | Streaming JSON Lines decoder with bounded memory | [EN](challenges/14-data-science/PY-007.en.md) · [FA](challenges/14-data-science/PY-007.fa.md) · [RU](challenges/14-data-science/PY-007.ru.md) · [Code](solutions/PY_007/solution.py) · [Tests](tests/test_py007.py) |
+| PY-008 | Length-prefixed binary frame decoder | [EN](challenges/09-networking/PY-008.en.md) · [FA](challenges/09-networking/PY-008.fa.md) · [RU](challenges/09-networking/PY-008.ru.md) · [Code](solutions/PY_008/solution.py) · [Tests](tests/test_py008.py) |
+| PY-009 | Inheritance-safe validated descriptors | [EN](challenges/02-oop/PY-009.en.md) · [FA](challenges/02-oop/PY-009.fa.md) · [RU](challenges/02-oop/PY-009.ru.md) · [Code](solutions/PY_009/solution.py) · [Tests](tests/test_py009.py) |
+| PY-010 | Process-local thread-safe idempotent outbox | [EN](challenges/08-design-patterns/PY-010.en.md) · [FA](challenges/08-design-patterns/PY-010.fa.md) · [RU](challenges/08-design-patterns/PY-010.ru.md) · [Code](solutions/PY_010/solution.py) · [Tests](tests/test_py010.py) |
+| PY-011 | Optimistic concurrency control with SQLite | [EN](challenges/11-databases/PY-011.en.md) · [FA](challenges/11-databases/PY-011.fa.md) · [RU](challenges/11-databases/PY-011.ru.md) · [Code](solutions/PY_011/solution.py) · [Tests](tests/test_py011.py) |
+| PY-012 | Cross-platform archive path traversal defense | [EN](challenges/12-security/PY-012.en.md) · [FA](challenges/12-security/PY-012.fa.md) · [RU](challenges/12-security/PY-012.ru.md) · [Code](solutions/PY_012/solution.py) · [Tests](tests/test_py012.py) |
+| PY-013 | Deterministic fault injection for recovery testing | [EN](challenges/13-testing/PY-013.en.md) · [FA](challenges/13-testing/PY-013.fa.md) · [RU](challenges/13-testing/PY-013.ru.md) · [Code](solutions/PY_013/solution.py) · [Tests](tests/test_py013.py) |
+
+| PY-014 | Bounded idempotency-key registry with atomic claims | [EN](challenges/10-distributed-systems/PY-014.en.md) · [FA](challenges/10-distributed-systems/PY-014.fa.md) · [RU](challenges/10-distributed-systems/PY-014.ru.md) · [Code](solutions/PY_014/solution.py) · [Tests](tests/test_py014.py) |
+| PY-015 | Pratt parser with explicit precedence and source positions | [EN](challenges/15-compiler-tooling/PY-015.en.md) · [FA](challenges/15-compiler-tooling/PY-015.fa.md) · [RU](challenges/15-compiler-tooling/PY-015.ru.md) · [Code](solutions/PY_015/solution.py) · [Tests](tests/test_py015.py) |
+| PY-016 | Streaming quantile estimation with the P² algorithm | [EN](challenges/14-data-science/PY-016.en.md) · [FA](challenges/14-data-science/PY-016.fa.md) · [RU](challenges/14-data-science/PY-016.ru.md) · [Code](solutions/PY_016/solution.py) · [Tests](tests/test_py016.py) |
+| PY-017 | Weak identity map with ABA-safe object lifetime | [EN](challenges/01-python-internals/PY-017.en.md) · [FA](challenges/01-python-internals/PY-017.fa.md) · [RU](challenges/01-python-internals/PY-017.ru.md) · [Code](solutions/PY_017/solution.py) · [Tests](tests/test_py017.py) |
+| PY-018 | Descriptor dependency graph with cycle detection | [EN](challenges/02-oop/PY-018.en.md) · [FA](challenges/02-oop/PY-018.fa.md) · [RU](challenges/02-oop/PY-018.ru.md) · [Code](solutions/PY_018/solution.py) · [Tests](tests/test_py018.py) |
+
 ## Development setup
 
 Python 3.11 or newer is recommended.
 
 ```bash
 python -m venv .venv
+# Windows PowerShell: .venv\\Scripts\\Activate.ps1
+# Linux/macOS: source .venv/bin/activate
 python -m pip install -e ".[dev]"
 python -m pytest -v
 ruff check .
 ```
 
-See the [challenge catalog](challenges/README.md), [learning guide](docs/learning-guide.fa.md), [difficulty levels](docs/difficulty-levels.md), [solution guidelines](docs/solution-guidelines.md), and [contributing guide](CONTRIBUTING.md).
+pytest runs the test suite, pytest-asyncio handles coroutine tests, and Ruff checks style and selected static issues. GitHub Actions runs the checks configured for the supported Python versions.
+
+## How we approach the exercises
+
+Correctness comes before optimization. Tests should cover ordinary input, boundaries, and failure paths. A green test suite tells you that the tested cases pass; it does not prove that a component is production-ready. Every solution should state what it does not handle as clearly as what it does.
+
+## Further reading
+
+- [Learning guide (Persian)](docs/learning-guide.fa.md)
+- [Difficulty levels](docs/difficulty-levels.md)
+- [Solution guidelines](docs/solution-guidelines.md)
+- [Learning roadmap](docs/learning-roadmap.md)
+- [Contributing](CONTRIBUTING.md)
 
 MIT License.
+
+| PY-019 | Stable K-Way Merge for Sorted Streams | [EN](challenges/04-algorithms/PY-019.en.md) · [FA](challenges/04-algorithms/PY-019.fa.md) · [RU](challenges/04-algorithms/PY-019.ru.md) · [Code](solutions/PY_019/solution.py) · [Tests](tests/test_py019.py) |
+| PY-020 | Bounded Async Map with Ordered Results | [EN](challenges/06-asyncio/PY-020.en.md) · [FA](challenges/06-asyncio/PY-020.fa.md) · [RU](challenges/06-asyncio/PY-020.ru.md) · [Code](solutions/PY_020/solution.py) · [Tests](tests/test_py020.py) |
+| PY-021 | Symlink-Aware Filesystem Containment | [EN](challenges/12-security/PY-021.en.md) · [FA](challenges/12-security/PY-021.fa.md) · [RU](challenges/12-security/PY-021.ru.md) · [Code](solutions/PY_021/solution.py) · [Tests](tests/test_py021.py) |
+| PY-022 | Transactional SQLite Lease Queue | [EN](challenges/11-databases/PY-022.en.md) · [FA](challenges/11-databases/PY-022.fa.md) · [RU](challenges/11-databases/PY-022.ru.md) · [Code](solutions/PY_022/solution.py) · [Tests](tests/test_py022.py) |
+| PY-023 | Deterministic Circuit Breaker State Machine | [EN](challenges/13-testing/PY-023.en.md) · [FA](challenges/13-testing/PY-023.fa.md) · [RU](challenges/13-testing/PY-023.ru.md) · [Code](solutions/PY_023/solution.py) · [Tests](tests/test_py023.py) |
+
+## Additional exercise bank
+
+100 new exercise briefs, PY-024–PY-123, are available in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). They are not counted as completed until trilingual guides, implementations, tests, and CI checks are in place.
