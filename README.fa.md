@@ -71,12 +71,20 @@
 | PY-011 | کنترل هم‌زمانی خوش‌بینانه با SQLite | [فارسی](challenges/11-databases/PY-011.fa.md) · [English](challenges/11-databases/PY-011.en.md) · [Русский](challenges/11-databases/PY-011.ru.md) · [کد](solutions/PY_011/solution.py) · [تست](tests/test_py011.py) |
 | PY-012 | دفاع چندسکویی در برابر Path Traversal آرشیو | [فارسی](challenges/12-security/PY-012.fa.md) · [English](challenges/12-security/PY-012.en.md) · [Русский](challenges/12-security/PY-012.ru.md) · [کد](solutions/PY_012/solution.py) · [تست](tests/test_py012.py) |
 | PY-013 | تزریق قطعی خطا برای آزمون بازیابی | [فارسی](challenges/13-testing/PY-013.fa.md) · [English](challenges/13-testing/PY-013.en.md) · [Русский](challenges/13-testing/PY-013.ru.md) · [کد](solutions/PY_013/solution.py) · [تست](tests/test_py013.py) |
-
 | PY-014 | رجیستری محدود کلیدهای Idempotency با Claim اتمی | [فارسی](challenges/10-distributed-systems/PY-014.fa.md) · [English](challenges/10-distributed-systems/PY-014.en.md) · [Русский](challenges/10-distributed-systems/PY-014.ru.md) · [کد](solutions/PY_014/solution.py) · [تست](tests/test_py014.py) |
 | PY-015 | پارسر Pratt با تقدم صریح و موقعیت منبع | [فارسی](challenges/15-compiler-tooling/PY-015.fa.md) · [English](challenges/15-compiler-tooling/PY-015.en.md) · [Русский](challenges/15-compiler-tooling/PY-015.ru.md) · [کد](solutions/PY_015/solution.py) · [تست](tests/test_py015.py) |
 | PY-016 | برآورد کوانتایل جریانی با الگوریتم P² | [فارسی](challenges/14-data-science/PY-016.fa.md) · [English](challenges/14-data-science/PY-016.en.md) · [Русский](challenges/14-data-science/PY-016.ru.md) · [کد](solutions/PY_016/solution.py) · [تست](tests/test_py016.py) |
 | PY-017 | نگاشت هویتی ضعیف با ایمنی چرخه عمر در برابر ABA | [فارسی](challenges/01-python-internals/PY-017.fa.md) · [English](challenges/01-python-internals/PY-017.en.md) · [Русский](challenges/01-python-internals/PY-017.ru.md) · [کد](solutions/PY_017/solution.py) · [تست](tests/test_py017.py) |
 | PY-018 | گراف وابستگی Descriptor با تشخیص چرخه | [فارسی](challenges/02-oop/PY-018.fa.md) · [English](challenges/02-oop/PY-018.en.md) · [Русский](challenges/02-oop/PY-018.ru.md) · [کد](solutions/PY_018/solution.py) · [تست](tests/test_py018.py) |
+| PY-019 | ادغام پایدار K-راهه برای جریان‌های مرتب | [فارسی](challenges/04-algorithms/PY-019.fa.md) · [English](challenges/04-algorithms/PY-019.en.md) · [Русский](challenges/04-algorithms/PY-019.ru.md) · [کد](solutions/PY_019/solution.py) · [تست](tests/test_py019.py) |
+| PY-020 | اجرای Async محدود با حفظ ترتیب خروجی | [فارسی](challenges/06-asyncio/PY-020.fa.md) · [English](challenges/06-asyncio/PY-020.en.md) · [Русский](challenges/06-asyncio/PY-020.ru.md) · [کد](solutions/PY_020/solution.py) · [تست](tests/test_py020.py) |
+| PY-021 | محدودسازی مسیر فایل‌سیستم با آگاهی از Symlink | [فارسی](challenges/12-security/PY-021.fa.md) · [English](challenges/12-security/PY-021.en.md) · [Русский](challenges/12-security/PY-021.ru.md) · [کد](solutions/PY_021/solution.py) · [تست](tests/test_py021.py) |
+| PY-022 | صف Lease تراکنشی با SQLite | [فارسی](challenges/11-databases/PY-022.fa.md) · [English](challenges/11-databases/PY-022.en.md) · [Русский](challenges/11-databases/PY-022.ru.md) · [کد](solutions/PY_022/solution.py) · [تست](tests/test_py022.py) |
+| PY-023 | ماشین حالت Circuit Breaker قطعی و آزمون‌پذیر | [فارسی](challenges/13-testing/PY-023.fa.md) · [English](challenges/13-testing/PY-023.en.md) · [Русский](challenges/13-testing/PY-023.ru.md) · [کد](solutions/PY_023/solution.py) · [تست](tests/test_py023.py) |
+| PY-024 | Descriptor کش‌شوندهٔ مستقل با امکان ابطال | [فارسی](challenges/01-python-internals/PY-024.fa.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [کد](solutions/PY_024/solution.py) · [تست](tests/test_py024.py) |
+| PY-025 | متاکلاس اعتبارسنج تداخل API عمومی در وراثت | [فارسی](challenges/02-oop/PY-025.fa.md) · [EN](challenges/02-oop/PY-025.en.md) · [RU](challenges/02-oop/PY-025.ru.md) · [کد](solutions/PY_025/solution.py) · [تست](tests/test_py025.py) |
+| PY-026 | ادغام امن فرادادهٔ تغییرناپذیر در وراثت | [فارسی](challenges/01-python-internals/PY-026.fa.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [کد](solutions/PY_026/solution.py) · [تست](tests/test_py026.py) |
+| PY-027–PY-030 | رجیستری Observer، پیکربندی Copy-on-Write، Lazy Loader و اعتبارسنج امضا | [FA](challenges/01-python-internals/PY-027-030.fa.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [RU](challenges/01-python-internals/PY-027-030.ru.md) · [کد](solutions/advanced_bank.py) · [تست](tests/test_advanced_bank.py) |
 
 ## راه‌اندازی محیط توسعه
 
@@ -115,26 +123,7 @@ pytest تست‌ها را اجرا می‌کند، pytest-asyncio برای تس�
 
 مجوز پروژه MIT است.
 
-| PY-019 | ادغام پایدار K-راهه برای جریان‌های مرتب | [فارسی](challenges/04-algorithms/PY-019.fa.md) · [English](challenges/04-algorithms/PY-019.en.md) · [Русский](challenges/04-algorithms/PY-019.ru.md) · [کد](solutions/PY_019/solution.py) · [تست](tests/test_py019.py) |
-| PY-020 | اجرای Async محدود با حفظ ترتیب خروجی | [فارسی](challenges/06-asyncio/PY-020.fa.md) · [English](challenges/06-asyncio/PY-020.en.md) · [Русский](challenges/06-asyncio/PY-020.ru.md) · [کد](solutions/PY_020/solution.py) · [تست](tests/test_py020.py) |
-| PY-021 | محدودسازی مسیر فایل‌سیستم با آگاهی از Symlink | [فارسی](challenges/12-security/PY-021.fa.md) · [English](challenges/12-security/PY-021.en.md) · [Русский](challenges/12-security/PY-021.ru.md) · [کد](solutions/PY_021/solution.py) · [تست](tests/test_py021.py) |
-| PY-022 | صف Lease تراکنشی با SQLite | [فارسی](challenges/11-databases/PY-022.fa.md) · [English](challenges/11-databases/PY-022.en.md) · [Русский](challenges/11-databases/PY-022.ru.md) · [کد](solutions/PY_022/solution.py) · [تست](tests/test_py022.py) |
-| PY-023 | ماشین حالت Circuit Breaker قطعی و آزمون‌پذیر | [فارسی](challenges/13-testing/PY-023.fa.md) · [English](challenges/13-testing/PY-023.en.md) · [Русский](challenges/13-testing/PY-023.ru.md) · [کد](solutions/PY_023/solution.py) · [تست](tests/test_py023.py) |
 
 ## بانک ۱۰۰ تمرین جدید
 
 ۱۰۰ صورت‌مسئله با شناسه‌های PY-024 تا PY-123 در [بانک ۱۰۰ تمرین](challenges/EXERCISE-BANK-100.md) قرار گرفته‌اند. این موارد تا زمان تکمیل مستندات سه‌زبانه، کد، تست و CI در آمار تمرین‌های کامل شمرده نمی‌شوند.
-
-
-## Newly completed challenges
-
-| ID | Topic | Materials |
-|---|---|---|
-| PY-024 | Descriptor کش‌شوندهٔ مستقل با امکان ابطال | [فارسی](challenges/01-python-internals/PY-024.fa.md) · [EN](challenges/01-python-internals/PY-024.en.md) · [RU](challenges/01-python-internals/PY-024.ru.md) · [کد](solutions/PY_024/solution.py) · [تست](tests/test_py024.py) |
-| PY-025 | متاکلاس اعتبارسنج تداخل API عمومی در وراثت | [فارسی](challenges/02-oop/PY-025.fa.md) · [EN](challenges/02-oop/PY-025.en.md) · [RU](challenges/02-oop/PY-025.ru.md) · [کد](solutions/PY_025/solution.py) · [تست](tests/test_py025.py) |
-
-| PY-026 | ادغام امن فرادادهٔ تغییرناپذیر در وراثت | [فارسی](challenges/01-python-internals/PY-026.fa.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [کد](solutions/PY_026/solution.py) · [تست](tests/test_py026.py) |
-
-## PY-027–PY-030
-
-| PY-027–PY-030 | رجیستری Observer، پیکربندی Copy-on-Write، Lazy Loader و اعتبارسنج امضا | [FA](challenges/01-python-internals/PY-027-030.fa.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [RU](challenges/01-python-internals/PY-027-030.ru.md) · [کد](solutions/advanced_bank.py) · [تست](tests/test_advanced_bank.py) |
