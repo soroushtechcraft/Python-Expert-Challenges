@@ -1,8 +1,8 @@
 # 100 Additional Python Expert Exercises (PY-024–PY-123)
 
-This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024, PY-025, and PY-026 are now fully implemented**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
+This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024 through PY-030 are now fully implemented**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
 
-Completed: [PY-024](01-python-internals/PY-024.en.md) · [PY-025](02-oop/PY-025.en.md) · [PY-026](01-python-internals/PY-026.en.md).
+Completed: [PY-024](01-python-internals/PY-024.en.md) · [PY-025](02-oop/PY-025.en.md) · [PY-026](01-python-internals/PY-026.en.md) · [PY-027–PY-030](01-python-internals/PY-027-030.en.md).
 
 Each brief must be developed to the repository's existing standard: precise API and input/output contract; assumptions and invariants; at least two approaches with trade-offs; complete Python 3.11+ solution; tests for normal, boundary, invalid, and failure cases; complexity; operational limitations; and extension questions. Concurrency and asyncio tasks must cover cancellation and cleanup. Security-related work must document its threat model and residual risks.
 
@@ -111,4 +111,4 @@ Each brief must be developed to the repository's existing standard: precise API 
 
 ## Publication rule
 
-Only PY-024, PY-025, and PY-026 are currently implemented from this bank. Do not mark PY-027–PY-123 as implemented or tested until their trilingual guides, code, tests, and CI pass. The main README and [challenge catalog](README.md) count only verified completed challenges.
+PY-024–PY-030 are currently implemented from this bank. Do not mark PY-031–PY-123 as implemented or tested until their trilingual guides, code, tests, and CI pass. The main README and [challenge catalog](README.md) count only verified completed challenges.
