@@ -32,7 +32,6 @@ def test_none_is_cached_and_delete_invalidates() -> None:
         @memoized_slot("_cached_value")
         def value(self) -> None:
             self.calls += 1
-            return None
 
     item = Item()
     assert item.value is None
