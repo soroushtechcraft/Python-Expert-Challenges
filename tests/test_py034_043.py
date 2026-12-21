@@ -1,5 +1,17 @@
 import pytest
-from solutions.py034_043 import *
+
+from solutions.py034_043 import (
+    IndexedMinHeap,
+    IntervalMap,
+    LFUCache,
+    PersistentSegmentTree,
+    RollbackDSU,
+    SuffixAutomaton,
+    astar,
+    external_merge_sort,
+    longest_unique_substring,
+    streaming_top_k,
+)
 
 def test_py034_heap():
  h=IndexedMinHeap(); h.push("a",5); h.push("b",2); h.push("c",3); h.update("a",1)
