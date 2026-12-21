@@ -4,7 +4,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
-| 01 | Python Internals | 20 | 4 |
+| 01 | Python Internals | 20 | 11 |
 | 02 | OOP, Metaclasses & Descriptors | 20 | 3 |
 | 03 | Functional Programming & Decorators | 20 | 1 |
 | 04 | Algorithms & Advanced Data Structures | 20 | 2 |
