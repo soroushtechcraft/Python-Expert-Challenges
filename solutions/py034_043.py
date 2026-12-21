@@ -1,9 +1,13 @@
 """Reference implementations for PY-034–PY-043."""
 from __future__ import annotations
-import heapq, itertools, math, tempfile
+import heapq
+import itertools
+import math
+import tempfile
 from collections import Counter
+from collections.abc import Callable, Iterable
 from pathlib import Path
-from typing import Callable, Iterable, TypeVar
+from typing import TypeVar
 K=TypeVar("K"); V=TypeVar("V")
 
 class IndexedMinHeap:
@@ -76,7 +80,7 @@ class IntervalMap:
         merged=[]
         for a,b,v in out:
             if merged and merged[-1][1]==a and merged[-1][2]==v:
-                x,y,z=merged.pop(); merged.append((x,b,z))
+                x, _, z = merged.pop(); merged.append((x,b,z))
             else: merged.append((a,b,v))
         self.items=merged
     def get(self,p,default=None):
@@ -106,7 +110,10 @@ def _write_run(chunk,d,i):
     return p
 
 def astar(start,goal,neighbors:Callable,heuristic:Callable):
-    q=[(heuristic(start),0,0,start)]; seq=itertools.count(1); best={start:0}; parent={}
+    start_h = heuristic(start)
+    if start_h < 0 or not math.isfinite(start_h):
+        raise ValueError("heuristic must be finite and non-negative")
+    q=[(start_h,0,0,start)]; seq=itertools.count(1); best={start:0}; parent={}
     while q:
         _,_,cost,node=heapq.heappop(q)
         if cost!=best.get(node): continue
