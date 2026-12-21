@@ -23,7 +23,7 @@
 
 ## وضعیت انتشار
 
-**۳۰ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**۳۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
 
 ## سرفصل‌ها
 
@@ -85,6 +85,9 @@
 | PY-025 | متاکلاس اعتبارسنج تداخل API عمومی در وراثت | [فارسی](challenges/02-oop/PY-025.fa.md) · [EN](challenges/02-oop/PY-025.en.md) · [RU](challenges/02-oop/PY-025.ru.md) · [کد](solutions/PY_025/solution.py) · [تست](tests/test_py025.py) |
 | PY-026 | ادغام امن فرادادهٔ تغییرناپذیر در وراثت | [فارسی](challenges/01-python-internals/PY-026.fa.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [کد](solutions/PY_026/solution.py) · [تست](tests/test_py026.py) |
 | PY-027–PY-030 | رجیستری Observer، پیکربندی Copy-on-Write، Lazy Loader و اعتبارسنج امضا | [FA](challenges/01-python-internals/PY-027-030.fa.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [RU](challenges/01-python-internals/PY-027-030.ru.md) · [کد](solutions/advanced_bank.py) · [تست](tests/test_advanced_bank.py) |
+| PY-031 | ویژگی memoized سازگار با __slots__ | [فارسی](challenges/01-python-internals/PY-031.fa.md) · [English](challenges/01-python-internals/PY-031.en.md) · [Русский](challenges/01-python-internals/PY-031.ru.md) · [کد](solutions/PY_031/solution.py) · [تست](tests/test_py031.py) |
+| PY-032 | نگاشت هویتی ضعیف و thread-safe برای کلیدهای غیرقابل‌هش | [فارسی](challenges/01-python-internals/PY-032.fa.md) · [English](challenges/01-python-internals/PY-032.en.md) · [Русский](challenges/01-python-internals/PY-032.ru.md) · [کد](solutions/PY_032/solution.py) · [تست](tests/test_py032.py) |
+| PY-033 | override تو‌در‌توی تنظیمات context-local با ContextVar | [فارسی](challenges/01-python-internals/PY-033.fa.md) · [English](challenges/01-python-internals/PY-033.en.md) · [Русский](challenges/01-python-internals/PY-033.ru.md) · [کد](solutions/PY_033/solution.py) · [تست](tests/test_py033.py) |
 
 ## راه‌اندازی محیط توسعه
 
