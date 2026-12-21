@@ -23,7 +23,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**30 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**33 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
 
 ## Curriculum
 
@@ -85,6 +85,9 @@ Beginner exercises are outside the scope of this collection. The planned mix per
 | PY-025 | Metaclass for inherited public API collision validation | [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [RU](challenges/02-oop/PY-025.ru.md) · [Code](solutions/PY_025/solution.py) · [Tests](tests/test_py025.py) |
 | PY-026 | Immutable class metadata with inheritance-safe merging | [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [RU](challenges/01-python-internals/PY-026.ru.md) · [Code](solutions/PY_026/solution.py) · [Tests](tests/test_py026.py) |
 | PY-027–PY-030 | Weak observer registry, copy-on-write config, thread-safe lazy loader, signature validation | [EN](challenges/01-python-internals/PY-027-030.en.md) · [FA](challenges/01-python-internals/PY-027-030.fa.md) · [RU](challenges/01-python-internals/PY-027-030.ru.md) · [Code](solutions/advanced_bank.py) · [Tests](tests/test_advanced_bank.py) |
+| PY-031 | Slots-compatible memoized property | [EN](challenges/01-python-internals/PY-031.en.md) · [FA](challenges/01-python-internals/PY-031.fa.md) · [RU](challenges/01-python-internals/PY-031.ru.md) · [Code](solutions/PY_031/solution.py) · [Tests](tests/test_py031.py) |
+| PY-032 | Thread-safe weak identity map for unhashable keys | [EN](challenges/01-python-internals/PY-032.en.md) · [FA](challenges/01-python-internals/PY-032.fa.md) · [RU](challenges/01-python-internals/PY-032.ru.md) · [Code](solutions/PY_032/solution.py) · [Tests](tests/test_py032.py) |
+| PY-033 | Nested context-local settings with ContextVar | [EN](challenges/01-python-internals/PY-033.en.md) · [FA](challenges/01-python-internals/PY-033.fa.md) · [RU](challenges/01-python-internals/PY-033.ru.md) · [Code](solutions/PY_033/solution.py) · [Tests](tests/test_py033.py) |
 
 ## Development setup
 
@@ -118,4 +121,4 @@ MIT License.
 
 ## Additional exercise bank
 
-100 new exercise briefs, PY-024–PY-123, are available in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). They are not counted as completed until trilingual guides, implementations, tests, and CI checks are in place.
+100 exercise briefs, PY-024–PY-123, are tracked in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). They are not counted as completed until trilingual guides, implementations, tests, and CI checks are in place.
