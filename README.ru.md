@@ -23,7 +23,7 @@
 
 ## Статус публикации
 
-**Опубликовано 30 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Опубликовано 33 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
 
 ## Учебная программа
 
@@ -85,6 +85,9 @@
 | PY-025 | Метакласс для проверки конфликтов публичного API при наследовании | [RU](challenges/02-oop/PY-025.ru.md) · [EN](challenges/02-oop/PY-025.en.md) · [FA](challenges/02-oop/PY-025.fa.md) · [Код](solutions/PY_025/solution.py) · [Тесты](tests/test_py025.py) |
 | PY-026 | Неизменяемые метаданные класса с безопасным слиянием | [RU](challenges/01-python-internals/PY-026.ru.md) · [EN](challenges/01-python-internals/PY-026.en.md) · [FA](challenges/01-python-internals/PY-026.fa.md) · [Код](solutions/PY_026/solution.py) · [Тесты](tests/test_py026.py) |
 | PY-027–PY-030 | Слабые наблюдатели, Copy-on-Write конфигурация, потокобезопасная ленивая загрузка и проверка сигнатур | [RU](challenges/01-python-internals/PY-027-030.ru.md) · [EN](challenges/01-python-internals/PY-027-030.en.md) · [FA](challenges/01-python-internals/PY-027-030.fa.md) · [Код](solutions/advanced_bank.py) · [Тесты](tests/test_advanced_bank.py) |
+| PY-031 | Мемоизированное свойство, совместимое с __slots__ | [RU](challenges/01-python-internals/PY-031.ru.md) · [EN](challenges/01-python-internals/PY-031.en.md) · [FA](challenges/01-python-internals/PY-031.fa.md) · [Код](solutions/PY_031/solution.py) · [Тесты](tests/test_py031.py) |
+| PY-032 | Потокобезопасная слабая карта идентичности для нехешируемых ключей | [RU](challenges/01-python-internals/PY-032.ru.md) · [EN](challenges/01-python-internals/PY-032.en.md) · [FA](challenges/01-python-internals/PY-032.fa.md) · [Код](solutions/PY_032/solution.py) · [Тесты](tests/test_py032.py) |
+| PY-033 | Вложенные контекстные настройки с ContextVar | [RU](challenges/01-python-internals/PY-033.ru.md) · [EN](challenges/01-python-internals/PY-033.en.md) · [FA](challenges/01-python-internals/PY-033.fa.md) · [Код](solutions/PY_033/solution.py) · [Тесты](tests/test_py033.py) |
 
 ## Настройка окружения
 
