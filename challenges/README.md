@@ -50,6 +50,21 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 - [PY-023 — Deterministic Circuit Breaker State Machine](13-testing/PY-023.en.md) — Research · [FA](13-testing/PY-023.fa.md) · [RU](13-testing/PY-023.ru.md) · [Code](../solutions/PY_023/solution.py) · [Tests](../tests/test_py023.py)
 
 
+## Implemented batch awaiting final CI
+
+The following ten challenges have reference implementations, trilingual guides, and tests. The latest pytest run passed **179 tests**; final Ruff/CI verification is still pending, so these items are not included in the 33 fully completed challenges yet.
+
+- PY-034 — Indexed Min-Heap with O(log n) key updates — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-035 — Least-Frequently-Used (LFU) Cache — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-036 — Interval Map with Range Assignment — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-037 — External Merge Sort — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-038 — A* Shortest-Path Search — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-039 — Longest Substring Without Repeating Characters — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-040 — Suffix Automaton — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-041 — Streaming Top-K — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-042 — Rollback Disjoint-Set Union — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+- PY-043 — Persistent Segment Tree — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
+
 ## Additional exercise backlog
 
 [100 additional exercise briefs: PY-024–PY-123](EXERCISE-BANK-100.md). These are not included in the completed count until their trilingual guides, implementations, tests, and CI checks are complete.
