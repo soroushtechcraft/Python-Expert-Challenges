@@ -63,4 +63,4 @@ def test_missing_storage_slot_is_rejected() -> None:
             @memoized_slot("_cache")
             def value(self) -> int:
                 return 1
-        assert isinstance(error.value.__cause__, TypeError)
+    assert isinstance(error.value.__cause__, TypeError)
