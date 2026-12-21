@@ -12,7 +12,9 @@
 
 | شاخص | وضعیت فعلی |
 |---|---:|
-| تمرین‌های تکمیل‌شده همراه با پیاده‌سازی و تست | **۳۳** |
+| تمرین‌های کاملاً تکمیل‌شده با موفقیت همهٔ بررسی‌های CI | **۳۳** |
+| پیاده‌سازی‌های جدید با تست موفق و بررسی نهایی Ruff در انتظار (PY-034 تا PY-043) | **۱۰** |
+| تعداد تست‌های موفق در آخرین اجرای pytest | **۱۷۹** |
 | صورت‌مسئله‌های بانک تمرین (PY-024 تا PY-123) | **۱۰۰** |
 | مشخصات جدید پروژه و تمرین (PY-124 تا PY-173) | **۵۰** |
 | هدف نهایی برنامهٔ آموزشی | **۳۰۰** |
@@ -34,7 +36,7 @@
 
 ## وضعیت انتشار
 
-**۳۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است.
+**۳۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده به‌طور کامل منتشر شده است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است. آخرین اجرای pytest شامل **۱۷۹ تست موفق** بوده است؛ تمرین‌های PY-034 تا PY-043 تست موفق دارند، اما تا سبزشدن بررسی نهایی Ruff و CI در شمار تمرین‌های تکمیل‌شده قرار نمی‌گیرند.
 
 ## سرفصل‌ها
 
@@ -99,6 +101,16 @@
 | PY-031 | ویژگی memoized سازگار با __slots__ | [فارسی](challenges/01-python-internals/PY-031.fa.md) · [English](challenges/01-python-internals/PY-031.en.md) · [Русский](challenges/01-python-internals/PY-031.ru.md) · [کد](solutions/PY_031/solution.py) · [تست](tests/test_py031.py) |
 | PY-032 | نگاشت هویتی ضعیف و thread-safe برای کلیدهای غیرقابل‌هش | [فارسی](challenges/01-python-internals/PY-032.fa.md) · [English](challenges/01-python-internals/PY-032.en.md) · [Русский](challenges/01-python-internals/PY-032.ru.md) · [کد](solutions/PY_032/solution.py) · [تست](tests/test_py032.py) |
 | PY-033 | override تو‌در‌توی تنظیمات context-local با ContextVar | [فارسی](challenges/01-python-internals/PY-033.fa.md) · [English](challenges/01-python-internals/PY-033.en.md) · [Русский](challenges/01-python-internals/PY-033.ru.md) · [کد](solutions/PY_033/solution.py) · [تست](tests/test_py033.py) |
+| PY-034 | هیپ کمینهٔ اندیس‌دار با به‌روزرسانی کلید در O(log n) | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-035 | کش با سیاست حذف کم‌استفاده‌ترین (LFU) | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-036 | نگاشت بازه‌ای با انتساب محدوده | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-037 | مرتب‌سازی ادغامی خارجی | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-038 | جست‌وجوی کوتاه‌ترین مسیر با الگوریتم A* | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-039 | بلندترین زیررشته بدون نویسهٔ تکراری | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-040 | اتوماتای پسوندی (Suffix Automaton) | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-041 | استخراج Top-K به‌صورت جریانی | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-042 | ساختار مجموعه‌های مجزا با قابلیت بازگشت (Rollback DSU) | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
+| PY-043 | درخت بازه‌ای پایدار (Persistent Segment Tree) | [فارسی](challenges/04-algorithms/PY-034-043.fa.md) · [English](challenges/04-algorithms/PY-034-043.en.md) · [Русский](challenges/04-algorithms/PY-034-043.ru.md) · [کد](solutions/py034_043.py) · [تست](tests/test_py034_043.py) · CI در انتظار |
 
 ## راه‌اندازی محیط توسعه
 
