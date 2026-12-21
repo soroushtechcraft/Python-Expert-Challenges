@@ -9,6 +9,7 @@ from collections import Counter
 from collections.abc import Callable, Iterable
 from pathlib import Path
 from typing import TypeVar
+
 K=TypeVar("K"); V=TypeVar("V")
 
 class IndexedMinHeap:
