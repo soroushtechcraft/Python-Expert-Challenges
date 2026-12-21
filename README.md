@@ -121,4 +121,4 @@ MIT License.
 
 ## Additional exercise bank
 
-100 exercise briefs, PY-024–PY-123, are tracked in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). They are not counted as completed until trilingual guides, implementations, tests, and CI checks are in place.
+100 exercise briefs, PY-024–PY-123, are tracked in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). The remaining briefs are not counted as completed until their trilingual guides, implementations, tests, and CI checks are in place.
