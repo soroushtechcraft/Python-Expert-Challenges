@@ -12,7 +12,9 @@ The point is to understand the engineering decisions behind the code—not just 
 
 | Metric | Current status |
 |---|---:|
-| Completed challenges with implementation and tests | **33** |
+| Fully completed challenges (all CI checks green) | **33** |
+| New implementations with passing pytest, final lint check pending (PY-034–PY-043) | **10** |
+| Test cases passed in latest pytest run | **179** |
 | Additional exercise briefs (PY-024–PY-123) | **100** |
 | New project and exercise specifications (PY-124–PY-173) | **50** |
 | Long-term curriculum target | **300** |
@@ -34,7 +36,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**33 of 300 planned challenges are published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count.
+**33 of 300 planned challenges are fully published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The latest pytest run reports **179 passed**; PY-034–PY-043 have passing tests but remain outside the completed count until the final Ruff/CI check is green.
 
 ## Curriculum
 
@@ -99,6 +101,16 @@ Beginner exercises are outside the scope of this collection. The planned mix per
 | PY-031 | Slots-compatible memoized property | [EN](challenges/01-python-internals/PY-031.en.md) · [FA](challenges/01-python-internals/PY-031.fa.md) · [RU](challenges/01-python-internals/PY-031.ru.md) · [Code](solutions/PY_031/solution.py) · [Tests](tests/test_py031.py) |
 | PY-032 | Thread-safe weak identity map for unhashable keys | [EN](challenges/01-python-internals/PY-032.en.md) · [FA](challenges/01-python-internals/PY-032.fa.md) · [RU](challenges/01-python-internals/PY-032.ru.md) · [Code](solutions/PY_032/solution.py) · [Tests](tests/test_py032.py) |
 | PY-033 | Nested context-local settings with ContextVar | [EN](challenges/01-python-internals/PY-033.en.md) · [FA](challenges/01-python-internals/PY-033.fa.md) · [RU](challenges/01-python-internals/PY-033.ru.md) · [Code](solutions/PY_033/solution.py) · [Tests](tests/test_py033.py) |
+| PY-034 | Indexed Min-Heap with O(log n) key updates | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-035 | Least-Frequently-Used (LFU) Cache | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-036 | Interval Map with Range Assignment | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-037 | External Merge Sort | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-038 | A* Shortest-Path Search | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-039 | Longest Substring Without Repeating Characters | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-040 | Suffix Automaton | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-041 | Streaming Top-K | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-042 | Rollback Disjoint-Set Union | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
+| PY-043 | Persistent Segment Tree | [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending |
 
 ## Development setup
 
