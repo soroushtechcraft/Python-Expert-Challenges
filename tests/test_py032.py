@@ -39,6 +39,7 @@ def test_pop_and_default_semantics() -> None:
     mapping.set(key, 9)
     assert mapping.pop(key) == 9
     assert mapping.pop(key, "missing") == "missing"
+    assert mapping.pop(key, ...) is ...
     with pytest.raises(KeyError):
         mapping.pop(key)
 
