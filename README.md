@@ -8,6 +8,17 @@ The point is to understand the engineering decisions behind the code—not just 
 
 **Languages:** [English](README.md) · [فارسی](README.fa.md) · [Русский](README.ru.md)
 
+## Repository snapshot
+
+| Metric | Current status |
+|---|---:|
+| Completed challenges with implementation and tests | **33** |
+| Additional exercise briefs (PY-024–PY-123) | **100** |
+| New project and exercise specifications (PY-124–PY-173) | **50** |
+| Long-term curriculum target | **300** |
+
+The 50-item [Project Lab](challenges/PROJECT-LAB-124-173.md) expands the practice track across algorithms, software architecture, concurrency, networking, databases, defensive security, testing, data/ML, compiler tooling, and capstone systems. These are specifications—not completed implementations—and do not change the completed count.
+
 ## Getting started
 
 If you are new to the repository, begin with the [Persian learning guide](docs/learning-guide.fa.md). For each challenge, try this sequence:
