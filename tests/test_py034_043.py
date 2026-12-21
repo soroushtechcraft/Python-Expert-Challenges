@@ -2,6 +2,7 @@ import pytest
 
 from solutions import py034_043
 
+
 def test_py034_heap():
  h=py034_043.IndexedMinHeap(); h.push("a",5); h.push("b",2); h.push("c",3); h.update("a",1)
  assert h.pop()==("a",1); assert h.remove("c")==3; assert h.pop()==("b",2)
