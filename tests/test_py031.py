@@ -56,11 +56,16 @@ def test_class_access_returns_descriptor_and_assignment_fails() -> None:
 
 
 def test_missing_storage_slot_is_rejected() -> None:
-    with pytest.raises((TypeError, RuntimeError), match="must declare storage slot") as error:
+    try:
         class Invalid:
             __slots__ = ()
 
             @memoized_slot("_cache")
             def value(self) -> int:
                 return 1
-    assert isinstance(error.value, TypeError) or isinstance(error.value.__cause__, TypeError)
+    except (TypeError, RuntimeError) as error:
+        cause = error.__cause__ if isinstance(error, RuntimeError) else error
+        assert isinstance(cause, TypeError)
+        assert "must declare storage slot" in str(cause)
+    else:
+        pytest.fail("class creation should reject a missing storage slot")
