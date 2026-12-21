@@ -18,7 +18,7 @@ class memoized_slot(Generic[T]):
         self.function: Callable[[Any], T] | None = None
         self.name: str | None = None
 
-    def __call__(self, function: Callable[[Any], T]) -> "memoized_slot[T]":
+    def __call__(self, function: Callable[[Any], T]) -> memoized_slot[T]:
         if self.function is not None:
             raise TypeError("descriptor is already bound to a function")
         self.function = function
