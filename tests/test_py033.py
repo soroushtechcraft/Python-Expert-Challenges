@@ -19,9 +19,8 @@ def test_nested_overrides_restore_previous_values() -> None:
 
 def test_exception_restores_context() -> None:
     settings = ContextSettings({"value": 1})
-    with pytest.raises(RuntimeError):
-        with settings.override(value=2):
-            raise RuntimeError("stop")
+    with pytest.raises(RuntimeError), settings.override(value=2):
+        raise RuntimeError("stop")
     assert settings.current()["value"] == 1
 
 
