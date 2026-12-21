@@ -112,3 +112,7 @@ Each brief must be developed to the repository's existing standard: precise API 
 ## Publication rule
 
 PY-024–PY-033 are currently implemented from this bank. Do not mark PY-034–PY-123 as implemented or tested until their trilingual guides, code, tests, and CI pass. The main README and [challenge catalog](README.md) count only verified completed challenges.
+
+## Additional project lab
+
+The next 50 project and exercise specifications are [PY-124–PY-173](PROJECT-LAB-124-173.md). They extend the existing PY-024–PY-123 exercise bank without reusing its identifiers. These entries are specifications only and do not increase the completed-challenge count.
