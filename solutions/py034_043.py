@@ -1,5 +1,6 @@
 """Reference implementations for PY-034–PY-043."""
 from __future__ import annotations
+
 import heapq
 import itertools
 import math
