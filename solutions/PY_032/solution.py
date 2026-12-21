@@ -7,6 +7,7 @@ from typing import Any, TypeVar, cast
 
 K = TypeVar("K")
 V = TypeVar("V")
+_MISSING = object()
 
 
 class WeakIdentityMap:
@@ -18,11 +19,6 @@ class WeakIdentityMap:
 
     def set(self, key: K, value: V) -> None:
         object_id = id(key)
-        try:
-            reference = weakref.ref(key)
-        except TypeError as exc:
-            raise TypeError("key must support weak references") from exc
-
         def cleanup(dead_ref: weakref.ReferenceType[Any], *, oid: int = object_id) -> None:
             with self._lock:
                 current = self._entries.get(oid)
@@ -44,12 +40,12 @@ class WeakIdentityMap:
                 return default
             return cast(V, entry[1])
 
-    def pop(self, key: K, default: Any = ...) -> V | Any:
+    def pop(self, key: K, default: Any = _MISSING) -> V | Any:
         with self._lock:
             object_id = id(key)
             entry = self._entries.get(object_id)
             if entry is None or entry[0]() is not key:
-                if default is ...:
+                if default is _MISSING:
                     raise KeyError(key)
                 return default
             del self._entries[object_id]
