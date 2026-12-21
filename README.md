@@ -122,3 +122,7 @@ MIT License.
 ## Additional exercise bank
 
 100 exercise briefs, PY-024–PY-123, are tracked in the [100-exercise bank](challenges/EXERCISE-BANK-100.md). The remaining briefs are not counted as completed until their trilingual guides, implementations, tests, and CI checks are in place.
+
+## New project lab (PY-124–PY-173)
+
+[Browse 50 additional project and exercise specifications](challenges/PROJECT-LAB-124-173.md). These are challenge briefs, not completed implementations; they are excluded from the published-completion count until reference solutions, tests, and CI verification are added.
