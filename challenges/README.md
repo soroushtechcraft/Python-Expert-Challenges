@@ -1,6 +1,6 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **30 of 300 challenges are currently complete.**
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **33 of 300 challenges are currently complete.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
@@ -65,3 +65,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 ## PY-027–PY-030
 
 - [PY-027–PY-030 — Python Internals Engineering Set](01-python-internals/PY-027-030.en.md) — [FA](01-python-internals/PY-027-030.fa.md) · [RU](01-python-internals/PY-027-030.ru.md) · [Code](../solutions/advanced_bank.py) · [Tests](../tests/test_advanced_bank.py)
+
+- [PY-031 — Slots-Compatible Memoized Property](01-python-internals/PY-031.en.md) — Advanced · [FA](01-python-internals/PY-031.fa.md) · [RU](01-python-internals/PY-031.ru.md) · [Code](../solutions/PY_031/solution.py) · [Tests](../tests/test_py031.py)
+- [PY-032 — Thread-Safe Weak Identity Map for Unhashable Keys](01-python-internals/PY-032.en.md) — Expert · [FA](01-python-internals/PY-032.fa.md) · [RU](01-python-internals/PY-032.ru.md) · [Code](../solutions/PY_032/solution.py) · [Tests](../tests/test_py032.py)
+- [PY-033 — Nested ContextVar Overrides](01-python-internals/PY-033.en.md) — Expert · [FA](01-python-internals/PY-033.fa.md) · [RU](01-python-internals/PY-033.ru.md) · [Code](../solutions/PY_033/solution.py) · [Tests](../tests/test_py033.py)
