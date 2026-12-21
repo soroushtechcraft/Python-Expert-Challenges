@@ -12,7 +12,9 @@
 
 | Показатель | Текущее значение |
 |---|---:|
-| Завершённые задачи с реализацией и тестами | **33** |
+| Полностью завершённые задачи (все проверки CI успешны) | **33** |
+| Новые реализации с успешными pytest-тестами, финальная проверка Ruff ожидается (PY-034–PY-043) | **10** |
+| Успешные тесты в последнем запуске pytest | **179** |
 | Дополнительные условия задач (PY-024–PY-123) | **100** |
 | Новые спецификации проектов и задач (PY-124–PY-173) | **50** |
 | Целевой объём учебной программы | **300** |
@@ -34,7 +36,7 @@
 
 ## Статус публикации
 
-**Опубликовано 33 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md).
+**Полностью опубликовано 33 из 300 запланированных задач.** Задача учитывается в этом числе только тогда, когда в репозитории есть условие, реализация и тесты. Актуальное количество указано в [каталоге задач](challenges/README.md). Последний запуск pytest завершился результатом **179 passed**; для PY-034–PY-043 тесты проходят, но эти задачи не включаются в число завершённых до успешного прохождения финальной проверки Ruff и CI.
 
 ## Учебная программа
 
@@ -99,6 +101,16 @@
 | PY-031 | Мемоизированное свойство, совместимое с __slots__ | [RU](challenges/01-python-internals/PY-031.ru.md) · [EN](challenges/01-python-internals/PY-031.en.md) · [FA](challenges/01-python-internals/PY-031.fa.md) · [Код](solutions/PY_031/solution.py) · [Тесты](tests/test_py031.py) |
 | PY-032 | Потокобезопасная слабая карта идентичности для нехешируемых ключей | [RU](challenges/01-python-internals/PY-032.ru.md) · [EN](challenges/01-python-internals/PY-032.en.md) · [FA](challenges/01-python-internals/PY-032.fa.md) · [Код](solutions/PY_032/solution.py) · [Тесты](tests/test_py032.py) |
 | PY-033 | Вложенные контекстные настройки с ContextVar | [RU](challenges/01-python-internals/PY-033.ru.md) · [EN](challenges/01-python-internals/PY-033.en.md) · [FA](challenges/01-python-internals/PY-033.fa.md) · [Код](solutions/PY_033/solution.py) · [Тесты](tests/test_py033.py) |
+| PY-034 | Индексируемая min-куча с обновлением ключа за O(log n) | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-035 | LFU-кэш с вытеснением наименее часто используемых элементов | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-036 | Карта интервалов с присваиванием диапазонов | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-037 | Внешняя сортировка слиянием | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-038 | Поиск кратчайшего пути алгоритмом A* | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-039 | Самая длинная подстрока без повторяющихся символов | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-040 | Суффиксный автомат | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-041 | Потоковое вычисление Top-K | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-042 | DSU с откатом операций (Rollback DSU) | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
+| PY-043 | Персистентное дерево отрезков | [RU](challenges/04-algorithms/PY-034-043.ru.md) · [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [Код](solutions/py034_043.py) · [Тесты](tests/test_py034_043.py) · CI ожидается |
 
 ## Настройка окружения
 
