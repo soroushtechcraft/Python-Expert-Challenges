@@ -12,7 +12,7 @@
 
 | Показатель | Текущее значение |
 |---|---:|
-| Полностью завершённые задачи (все проверки CI успешны) | **33** |
+| Полностью завершённые задачи (все проверки CI успешны) | **38** |
 | Новые реализации с успешными pytest-тестами, финальная проверка Ruff ожидается (PY-034–PY-043) | **10** |
 | Успешные тесты в последнем запуске pytest | **179** |
 | Дополнительные условия задач (PY-024–PY-123) | **100** |
@@ -149,3 +149,12 @@ pytest запускает тесты, pytest-asyncio используется д
 ## Новая лаборатория проектов (PY-124–PY-173)
 
 [Открыть 50 новых спецификаций проектов и задач](challenges/PROJECT-LAB-124-173.md). Сейчас это условия и критерии приёмки, а не готовые реализации; они не включаются в число завершённых задач до добавления эталонного кода, тестов и проверки CI.
+
+
+## Задачи по функциональному программированию (PY-044–PY-048)
+
+- [PY-044 — Композиционные трансдьюсеры Map/Filter/Take](challenges/03-functional/PY-044.ru.md) · [EN](challenges/03-functional/PY-044.en.md) · [FA](challenges/03-functional/PY-044.fa.md) · [Код](solutions/PY_044/solution.py) · [Тесты](tests/test_py044.py)
+- [PY-045 — Ограниченное мемоизирование с типизированными ключами](challenges/03-functional/PY-045.ru.md) · [EN](challenges/03-functional/PY-045.en.md) · [FA](challenges/03-functional/PY-045.fa.md) · [Код](solutions/PY_045/solution.py) · [Тесты](tests/test_py045.py)
+- [PY-046 — Комбинатор повторов с внедрёнными часами и джиттером](challenges/03-functional/PY-046.ru.md) · [EN](challenges/03-functional/PY-046.en.md) · [FA](challenges/03-functional/PY-046.fa.md) · [Код](solutions/PY_046/solution.py) · [Тесты](tests/test_py046.py)
+- [PY-047 — Конвейер с коротким замыканием и типизированной ошибкой](challenges/03-functional/PY-047.ru.md) · [EN](challenges/03-functional/PY-047.en.md) · [FA](challenges/03-functional/PY-047.fa.md) · [Код](solutions/PY_047/solution.py) · [Тесты](tests/test_py047.py)
+- [PY-048 — Потоковая группировка непоследовательных ключей](challenges/03-functional/PY-048.ru.md) · [EN](challenges/03-functional/PY-048.en.md) · [FA](challenges/03-functional/PY-048.fa.md) · [Код](solutions/PY_048/solution.py) · [Тесты](tests/test_py048.py)
