@@ -1,6 +1,7 @@
 import pytest
 
-from solutions.PY_047.solution import Ok, Err, bind, pipeline
+from solutions.PY_047.solution import Err, Ok, bind, pipeline
+
 
 def test_success(): assert pipeline(" 42 ",lambda s:Ok(s.strip()),lambda s:Ok(int(s)),lambda n:Ok(n*2))==Ok(84)
 def test_short_circuit_identity():
