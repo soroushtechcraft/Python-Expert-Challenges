@@ -5,6 +5,7 @@ import pytest
 
 from solutions.PY_045.solution import bounded_memoize
 
+
 def test_typed_keys_and_lru_eviction():
     calls=[]
     @bounded_memoize(2)
