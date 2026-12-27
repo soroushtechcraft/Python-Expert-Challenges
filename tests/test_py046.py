@@ -1,4 +1,5 @@
 import pytest
+
 from solutions.PY_046.solution import retry_call
 
 def test_backoff_and_jitter_are_deterministic():
@@ -28,7 +29,7 @@ def test_non_retryable_exception_propagates_immediately():
     {"attempts":0},{"base_delay":-1},{"max_delay":-1},{"jitter":1.1}
 ])
 def test_invalid_configuration(kwargs):
-    base=dict(attempts=2,base_delay=1,max_delay=3,jitter=0,retry_on=(OSError,),sleep=lambda _:None,random_value=lambda:.5)
+    base={"attempts":2,"base_delay":1,"max_delay":3,"jitter":0,"retry_on":(OSError,),"sleep":lambda _:None,"random_value":lambda:.5}
     base.update(kwargs)
     with pytest.raises(ValueError): retry_call(lambda:1,**base)
 
