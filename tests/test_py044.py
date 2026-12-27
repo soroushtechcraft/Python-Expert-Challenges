@@ -1,6 +1,7 @@
 import pytest
 
-from solutions.PY_044.solution import transduce, mapping, filtering, taking, Reduced
+from solutions.PY_044.solution import Reduced, filtering, mapping, taking, transduce
+
 
 def test_composition_order_and_take():
     result=transduce(range(10), lambda a,x:a+[x], [], mapping(lambda x:x*2), filtering(lambda x:x%4==0), taking(3))
