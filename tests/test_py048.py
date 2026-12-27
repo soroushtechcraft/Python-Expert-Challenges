@@ -1,4 +1,5 @@
 import pytest
+
 from solutions.PY_048.solution import group_noncontiguous
 
 def test_group_order():
