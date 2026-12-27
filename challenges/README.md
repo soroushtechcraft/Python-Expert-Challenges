@@ -1,12 +1,12 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **33 of 300 challenges are currently complete.**
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **38 of 300 challenges have complete trilingual guides, implementations and tests committed; CI for the latest batch is pending.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
 | 01 | Python Internals | 20 | 11 |
 | 02 | OOP, Metaclasses & Descriptors | 20 | 3 |
-| 03 | Functional Programming & Decorators | 20 | 1 |
+| 03 | Functional Programming & Decorators | 20 | 6 |
 | 04 | Algorithms & Advanced Data Structures | 20 | 2 |
 | 05 | Concurrency, Threading & Multiprocessing | 20 | 1 |
 | 06 | Asyncio & Event-Driven Programming | 20 | 2 |
@@ -88,3 +88,12 @@ The following ten challenges have reference implementations, trilingual guides, 
 ## New project and exercise specifications
 
 [PY-124–PY-173: 50 additional project and exercise briefs](PROJECT-LAB-124-173.md). These specifications are not counted as complete until reference implementations, tests, and CI verification are present.
+
+
+## PY-044–PY-048 — Functional Programming
+
+- [PY-044 — Map/Filter/Take Transducers](03-functional/PY-044.en.md) · [FA](03-functional/PY-044.fa.md) · [RU](03-functional/PY-044.ru.md) · [Code](../solutions/PY_044/solution.py) · [Tests](../tests/test_py044.py)
+- [PY-045 — Bounded Memoization with Typed Cache Keys](03-functional/PY-045.en.md) · [FA](03-functional/PY-045.fa.md) · [RU](03-functional/PY-045.ru.md) · [Code](../solutions/PY_045/solution.py) · [Tests](../tests/test_py045.py)
+- [PY-046 — Retry Combinator with Injected Clock and Jitter](03-functional/PY-046.en.md) · [FA](03-functional/PY-046.fa.md) · [RU](03-functional/PY-046.ru.md) · [Code](../solutions/PY_046/solution.py) · [Tests](../tests/test_py046.py)
+- [PY-047 — Typed-Failure Short-Circuit Pipeline](03-functional/PY-047.en.md) · [FA](03-functional/PY-047.fa.md) · [RU](03-functional/PY-047.ru.md) · [Code](../solutions/PY_047/solution.py) · [Tests](../tests/test_py047.py)
+- [PY-048 — Streaming Groupby for Non-Contiguous Keys](03-functional/PY-048.en.md) · [FA](03-functional/PY-048.fa.md) · [RU](03-functional/PY-048.ru.md) · [Code](../solutions/PY_048/solution.py) · [Tests](../tests/test_py048.py)
