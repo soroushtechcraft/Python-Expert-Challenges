@@ -1,6 +1,6 @@
 # 100 Additional Python Expert Exercises (PY-024–PY-123)
 
-This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024 through PY-033 are now fully implemented**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
+This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024 through PY-033 and PY-044 through PY-048 now have complete trilingual guides, reference implementations and automated tests; CI for PY-044–PY-048 is pending**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
 
 Completed: [PY-024](01-python-internals/PY-024.en.md) · [PY-025](02-oop/PY-025.en.md) · [PY-026](01-python-internals/PY-026.en.md) · [PY-027–PY-030](01-python-internals/PY-027-030.en.md) · [PY-031](01-python-internals/PY-031.en.md) · [PY-032](01-python-internals/PY-032.en.md) · [PY-033](01-python-internals/PY-033.en.md).
 
@@ -28,11 +28,11 @@ Each brief must be developed to the repository's existing standard: precise API 
 | PY-041 | Algorithms | Streaming top-k with deterministic ties |
 | PY-042 | Algorithms | Rollback disjoint-set union |
 | PY-043 | Algorithms | Persistent segment tree for range sums |
-| PY-044 | Functional programming | Map/filter/take transducers |
-| PY-045 | Functional programming | Bounded memoization with typed cache keys |
-| PY-046 | Functional programming | Retry combinator with injected clock and jitter |
-| PY-047 | Functional programming | Typed-failure short-circuit pipeline |
-| PY-048 | Functional programming | Streaming groupby for non-contiguous keys |
+| PY-044 | Functional programming | Map/filter/take transducers — implemented; CI pending |
+| PY-045 | Functional programming | Bounded memoization with typed cache keys — implemented; CI pending |
+| PY-046 | Functional programming | Retry combinator with injected clock and jitter — implemented; CI pending |
+| PY-047 | Functional programming | Typed-failure short-circuit pipeline — implemented; CI pending |
+| PY-048 | Functional programming | Streaming groupby for non-contiguous keys — implemented; CI pending |
 | PY-049 | Functional programming | Signature-preserving function composition |
 | PY-050 | Functional programming | Persistent immutable mapping |
 | PY-051 | Functional programming | Debounce scheduler with fake clock |
