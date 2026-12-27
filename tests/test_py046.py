@@ -2,6 +2,7 @@ import pytest
 
 from solutions.PY_046.solution import retry_call
 
+
 def test_backoff_and_jitter_are_deterministic():
     calls=0; delays=[]
     def op():
