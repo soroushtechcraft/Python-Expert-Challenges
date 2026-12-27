@@ -2,9 +2,10 @@
 from __future__ import annotations
 
 from collections import OrderedDict, namedtuple
+from collections.abc import Callable
 from functools import wraps
 from threading import RLock
-from typing import Any, Callable, TypeVar
+from typing import Any, TypeVar
 
 F=TypeVar("F", bound=Callable[..., Any])
 CacheInfo=namedtuple("CacheInfo", "hits misses maxsize currsize")
