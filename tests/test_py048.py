@@ -2,6 +2,7 @@ import pytest
 
 from solutions.PY_048.solution import group_noncontiguous
 
+
 def test_group_order():
     data=[("a",1),("b",2),("a",3),("c",4),("b",5)]
     assert list(group_noncontiguous(data,key=lambda x:x[0]))==[("a",[("a",1),("a",3)]),("b",[("b",2),("b",5)]),("c",[("c",4)])]
