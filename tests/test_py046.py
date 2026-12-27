@@ -36,3 +36,20 @@ def test_sleep_is_not_called_after_success():
     delays=[]
     assert retry_call(lambda:9,attempts=3,base_delay=1,max_delay=2,jitter=.2,retry_on=(OSError,),sleep=delays.append,random_value=lambda:.5)==9
     assert delays==[]
+
+def test_large_attempt_count_never_overflows_backoff():
+    calls=0
+    def op():
+        nonlocal calls
+        calls+=1
+        if calls<1030: raise OSError("transient")
+        return "done"
+    result=retry_call(op,attempts=1030,base_delay=1,max_delay=2,jitter=0,retry_on=(OSError,),sleep=lambda _:None,random_value=lambda:.5)
+    assert result=="done" and calls==1030
+
+def test_non_finite_configuration_and_randomness_rejected():
+    with pytest.raises(ValueError):
+        retry_call(lambda:1,attempts=1,base_delay=float("nan"),max_delay=2,jitter=0,retry_on=(OSError,),sleep=lambda _:None,random_value=lambda:.5)
+    def fail(): raise OSError("retry")
+    with pytest.raises(ValueError):
+        retry_call(fail,attempts=2,base_delay=1,max_delay=2,jitter=0,retry_on=(OSError,),sleep=lambda _:None,random_value=lambda:float("nan"))
