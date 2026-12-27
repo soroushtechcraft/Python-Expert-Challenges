@@ -1,12 +1,13 @@
 """Typed Result values and a short-circuiting functional pipeline."""
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Any, Callable, Generic, TypeVar, Union
+from typing import Any, Generic, TypeVar
 T=TypeVar("T"); U=TypeVar("U"); E=TypeVar("E")
 @dataclass(frozen=True)
 class Ok(Generic[T]): value:T
 @dataclass(frozen=True)
 class Err(Generic[E]): error:E
-Result=Union[Ok[T],Err[E]]
+Result=Ok[T] | Err[E]
 def bind(result:Result[T,E],step:Callable[[T],Result[U,E]])->Result[U,E]:
     if isinstance(result,Err): return result
     if isinstance(result,Ok):
