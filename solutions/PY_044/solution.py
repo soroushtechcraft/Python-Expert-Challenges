@@ -41,11 +41,14 @@ def taking(count: int) -> Transducer:
             seen += 1
             return Reduced(result) if seen >= count else result
         return reduced
+    transform.stop_before_source = count == 0
     return transform
 
 def transduce(source: Iterable[A], reducer: Reducer[R], initial: R,
               *transducers: Transducer) -> R:
     """Apply transducers left-to-right; stop when a reducer returns Reduced."""
+    if any(getattr(transform, "stop_before_source", False) for transform in transducers):
+        return initial
     step = reducer
     for transform in reversed(transducers):
         step = transform(step)
