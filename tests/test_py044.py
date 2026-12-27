@@ -1,4 +1,5 @@
 import pytest
+
 from solutions.PY_044.solution import transduce, mapping, filtering, taking, Reduced
 
 def test_composition_order_and_take():
