@@ -12,7 +12,7 @@ The point is to understand the engineering decisions behind the code—not just 
 
 | Metric | Current status |
 |---|---:|
-| Fully completed challenges (all CI checks green) | **33** |
+| Fully completed challenges (guides, implementation and tests committed; CI pending) | **38** |
 | New implementations with passing pytest, final lint check pending (PY-034–PY-043) | **10** |
 | Test cases passed in latest pytest run | **179** |
 | Additional exercise briefs (PY-024–PY-123) | **100** |
@@ -36,7 +36,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**33 of 300 planned challenges are fully published.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The latest pytest run reports **179 passed**; PY-034–PY-043 have passing tests but remain outside the completed count until the final Ruff/CI check is green.
+**38 of 300 planned challenges have complete guides, reference implementations and tests committed; the latest batch's CI is pending.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The last verified baseline was 179 passed before PY-044–PY-048. The new batch has its own focused tests; see the linked GitHub Actions run for validation.
 
 ## Curriculum
 
@@ -149,3 +149,12 @@ MIT License.
 ## New project lab (PY-124–PY-173)
 
 [Browse 50 additional project and exercise specifications](challenges/PROJECT-LAB-124-173.md). These are challenge briefs, not completed implementations; they are excluded from the published-completion count until reference solutions, tests, and CI verification are added.
+
+
+## Functional programming challenges (PY-044–PY-048)
+
+- [PY-044 — Map/Filter/Take Transducers](challenges/03-functional/PY-044.en.md) · [FA](challenges/03-functional/PY-044.fa.md) · [RU](challenges/03-functional/PY-044.ru.md) · [Code](solutions/PY_044/solution.py) · [Tests](tests/test_py044.py)
+- [PY-045 — Bounded Memoization with Typed Cache Keys](challenges/03-functional/PY-045.en.md) · [FA](challenges/03-functional/PY-045.fa.md) · [RU](challenges/03-functional/PY-045.ru.md) · [Code](solutions/PY_045/solution.py) · [Tests](tests/test_py045.py)
+- [PY-046 — Retry Combinator with Injected Clock and Jitter](challenges/03-functional/PY-046.en.md) · [FA](challenges/03-functional/PY-046.fa.md) · [RU](challenges/03-functional/PY-046.ru.md) · [Code](solutions/PY_046/solution.py) · [Tests](tests/test_py046.py)
+- [PY-047 — Typed-Failure Short-Circuit Pipeline](challenges/03-functional/PY-047.en.md) · [FA](challenges/03-functional/PY-047.fa.md) · [RU](challenges/03-functional/PY-047.ru.md) · [Code](solutions/PY_047/solution.py) · [Tests](tests/test_py047.py)
+- [PY-048 — Streaming Groupby for Non-Contiguous Keys](challenges/03-functional/PY-048.en.md) · [FA](challenges/03-functional/PY-048.fa.md) · [RU](challenges/03-functional/PY-048.ru.md) · [Code](solutions/PY_048/solution.py) · [Tests](tests/test_py048.py)
