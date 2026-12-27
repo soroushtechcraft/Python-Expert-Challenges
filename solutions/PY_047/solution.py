@@ -1,6 +1,6 @@
 """Typed Result values and a short-circuiting functional pipeline."""
 from dataclasses import dataclass
-from typing import TypeVar, Generic, Union, Callable, Any
+from typing import Any, Callable, Generic, TypeVar, Union
 T=TypeVar("T"); U=TypeVar("U"); E=TypeVar("E")
 @dataclass(frozen=True)
 class Ok(Generic[T]): value:T
