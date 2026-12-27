@@ -1,8 +1,9 @@
 """Composable map/filter/take transducers with explicit early termination."""
 from __future__ import annotations
+
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
-from typing import TypeVar, Generic, Any
+from typing import Any, Generic, TypeVar
 
 A=TypeVar("A"); B=TypeVar("B"); R=TypeVar("R")
 @dataclass(frozen=True)
