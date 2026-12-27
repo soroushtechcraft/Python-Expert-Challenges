@@ -1,9 +1,10 @@
 """Thread-safe bounded LRU memoization that distinguishes argument types."""
 from __future__ import annotations
+
 from collections import OrderedDict, namedtuple
 from functools import wraps
 from threading import RLock
-from typing import Callable, TypeVar, Any
+from typing import Any, Callable, TypeVar
 
 F=TypeVar("F", bound=Callable[..., Any])
 CacheInfo=namedtuple("CacheInfo", "hits misses maxsize currsize")
