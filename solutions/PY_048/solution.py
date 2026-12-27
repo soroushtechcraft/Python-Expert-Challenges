@@ -2,6 +2,7 @@
 from collections import OrderedDict
 from collections.abc import Callable, Iterable, Iterator
 from typing import TypeVar
+
 T=TypeVar("T"); K=TypeVar("K")
 def group_noncontiguous(items:Iterable[T],key:Callable[[T],K])->Iterator[tuple[K,list[T]]]:
     groups:OrderedDict[K,list[T]]=OrderedDict()
