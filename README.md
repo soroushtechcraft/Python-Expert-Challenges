@@ -14,7 +14,7 @@ The point is to understand the engineering decisions behind the code—not just 
 |---|---:|
 | Fully completed challenges (guides, implementation and tests committed; CI pending) | **38** |
 | New implementations with passing pytest, final lint check pending (PY-034–PY-043) | **10** |
-| Test cases passed in latest pytest run | **179** |
+| Test cases passed in latest pytest run | **209** |
 | Additional exercise briefs (PY-024–PY-123) | **100** |
 | New project and exercise specifications (PY-124–PY-173) | **50** |
 | Long-term curriculum target | **300** |
@@ -36,7 +36,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**38 of 300 planned challenges have complete guides, reference implementations and tests committed; the latest batch's CI is pending.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The last verified baseline was 179 passed before PY-044–PY-048. The new batch has its own focused tests; see the linked GitHub Actions run for validation.
+**38 of 300 planned challenges have complete guides, reference implementations and tests committed; the latest batch's CI is pending.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The latest full pytest run collected 209 tests and all passed. Ruff then reported one import-spacing issue in `solutions/PY_047/solution.py`; that issue was corrected in commit `cf1fed7`. A fresh CI run for that correction has not yet been observed.
 
 ## Curriculum
 
