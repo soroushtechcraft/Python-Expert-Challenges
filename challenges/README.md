@@ -52,7 +52,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 
 ## Implemented batch awaiting final CI
 
-The following ten challenges have reference implementations, trilingual guides, and tests. The latest pytest run passed **179 tests**; final Ruff/CI verification is still pending, so these items are not included in the 33 fully completed challenges yet.
+The following ten challenges have reference implementations, trilingual guides, and tests. The latest full pytest run passed **209 tests**; Ruff found one import-spacing issue in PY-047, corrected in commit `cf1fed7`; a fresh CI verification is still pending, so these items are not included in the 33 fully completed challenges yet.
 
 - PY-034 — Indexed Min-Heap with O(log n) key updates — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
 - PY-035 — Least-Frequently-Used (LFU) Cache — [EN](challenges/04-algorithms/PY-034-043.en.md) · [FA](challenges/04-algorithms/PY-034-043.fa.md) · [RU](challenges/04-algorithms/PY-034-043.ru.md) · [Code](solutions/py034_043.py) · [Tests](tests/test_py034_043.py) · CI pending
