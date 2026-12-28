@@ -2,6 +2,7 @@
 from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Any, Generic, TypeVar
+
 T=TypeVar("T"); U=TypeVar("U"); E=TypeVar("E")
 @dataclass(frozen=True)
 class Ok(Generic[T]): value:T
