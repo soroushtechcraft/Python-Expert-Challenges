@@ -1,6 +1,6 @@
 # 100 Additional Python Expert Exercises (PY-024–PY-123)
 
-This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024 through PY-033 and PY-044 through PY-048 now have complete trilingual guides, reference implementations and automated tests; CI for PY-044–PY-048 is pending**, with English, Persian, and Russian guides, reference code, automated tests, and passing CI. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
+This file tracks 100 additional exercise specifications (PY-024–PY-123). **PY-024 through PY-033 and PY-044 through PY-048 have complete trilingual guides, reference implementations and automated tests committed. CI for PY-044–PY-048 remains pending:** the latest full pytest run passed 209 tests, but Ruff found an import-spacing issue in PY-047. The issue was corrected in commit `cf1fed7`; a fresh CI result has not yet been observed. The remaining entries are problem briefs and are not counted as completed challenges until their full materials and CI checks are in place.
 
 Completed: [PY-024](01-python-internals/PY-024.en.md) · [PY-025](02-oop/PY-025.en.md) · [PY-026](01-python-internals/PY-026.en.md) · [PY-027–PY-030](01-python-internals/PY-027-030.en.md) · [PY-031](01-python-internals/PY-031.en.md) · [PY-032](01-python-internals/PY-032.en.md) · [PY-033](01-python-internals/PY-033.en.md).
 
