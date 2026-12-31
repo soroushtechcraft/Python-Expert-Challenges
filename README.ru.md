@@ -12,7 +12,7 @@
 
 | Показатель | Текущее значение |
 |---|---:|
-| Задачи с тремя руководствами, кодом и тестами (CI новой серии ожидается) | **38** |
+| Задачи с тремя руководствами, кодом и тестами (CI новой серии ожидается) | **43** |
 | Новые реализации с успешными pytest-тестами, финальная проверка Ruff ожидается (PY-034–PY-043) | **10** |
 | Успешные тесты в последнем запуске pytest | **209** |
 | Дополнительные условия задач (PY-024–PY-123) | **100** |
@@ -158,3 +158,14 @@ pytest запускает тесты, pytest-asyncio используется д
 - [PY-046 — Комбинатор повторов с внедрёнными часами и джиттером](challenges/03-functional/PY-046.ru.md) · [EN](challenges/03-functional/PY-046.en.md) · [FA](challenges/03-functional/PY-046.fa.md) · [Код](solutions/PY_046/solution.py) · [Тесты](tests/test_py046.py)
 - [PY-047 — Конвейер с коротким замыканием и типизированной ошибкой](challenges/03-functional/PY-047.ru.md) · [EN](challenges/03-functional/PY-047.en.md) · [FA](challenges/03-functional/PY-047.fa.md) · [Код](solutions/PY_047/solution.py) · [Тесты](tests/test_py047.py)
 - [PY-048 — Потоковая группировка непоследовательных ключей](challenges/03-functional/PY-048.ru.md) · [EN](challenges/03-functional/PY-048.en.md) · [FA](challenges/03-functional/PY-048.fa.md) · [Код](solutions/PY_048/solution.py) · [Тесты](tests/test_py048.py)
+
+
+## PY-059–PY-063 — Инженерия конкурентности
+
+- [PY-059 — Асинхронный пул ресурсов с безопасной отменой](challenges/05-concurrency/PY-059.ru.md) · [EN](challenges/05-concurrency/PY-059.en.md) · [FA](challenges/05-concurrency/PY-059.fa.md) · [RU](challenges/05-concurrency/PY-059.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Expert
+- [PY-060 — Детектор взаимоблокировок по графу ожидания](challenges/05-concurrency/PY-060.ru.md) · [EN](challenges/05-concurrency/PY-060.en.md) · [FA](challenges/05-concurrency/PY-060.fa.md) · [RU](challenges/05-concurrency/PY-060.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+- [PY-061 — Token Bucket с внедряемыми монотонными часами](challenges/05-concurrency/PY-061.ru.md) · [EN](challenges/05-concurrency/PY-061.en.md) · [FA](challenges/05-concurrency/PY-061.fa.md) · [RU](challenges/05-concurrency/PY-061.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Advanced
+- [PY-062 — Карта блокировок по ключам с безопасным удалением](challenges/05-concurrency/PY-062.ru.md) · [EN](challenges/05-concurrency/PY-062.en.md) · [FA](challenges/05-concurrency/PY-062.fa.md) · [RU](challenges/05-concurrency/PY-062.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Master
+- [PY-063 — Детерминированный симулятор планировщика Work-Stealing](challenges/05-concurrency/PY-063.ru.md) · [EN](challenges/05-concurrency/PY-063.en.md) · [FA](challenges/05-concurrency/PY-063.fa.md) · [RU](challenges/05-concurrency/PY-063.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+
+Закоммичено руководств, реализаций и тестов: **43 из 300**. CI проверяется отдельно.

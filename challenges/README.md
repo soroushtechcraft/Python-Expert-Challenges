@@ -1,6 +1,6 @@
 # Challenge Catalog
 
-The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **38 of 300 challenges have complete trilingual guides, implementations and tests committed; CI for the latest batch is pending.**
+The target curriculum contains 15 domains with 20 challenges each (300 total). Only published challenges with three language guides, a corresponding implementation, and automated tests are counted as complete. **43 of 300 challenges have complete trilingual guides, implementations and tests committed; CI for the latest batch is pending.**
 
 | # | Domain | Planned count | Published |
 |---:|---|---:|---:|
@@ -8,7 +8,7 @@ The target curriculum contains 15 domains with 20 challenges each (300 total). O
 | 02 | OOP, Metaclasses & Descriptors | 20 | 3 |
 | 03 | Functional Programming & Decorators | 20 | 6 |
 | 04 | Algorithms & Advanced Data Structures | 20 | 2 |
-| 05 | Concurrency, Threading & Multiprocessing | 20 | 1 |
+| 05 | Concurrency, Threading & Multiprocessing | 20 | 6 |
 | 06 | Asyncio & Event-Driven Programming | 20 | 2 |
 | 07 | Memory Management & Performance | 20 | 1 |
 | 08 | Design Patterns & Software Architecture | 20 | 1 |
@@ -97,3 +97,12 @@ The following ten challenges have reference implementations, trilingual guides, 
 - [PY-046 — Retry Combinator with Injected Clock and Jitter](03-functional/PY-046.en.md) · [FA](03-functional/PY-046.fa.md) · [RU](03-functional/PY-046.ru.md) · [Code](../solutions/PY_046/solution.py) · [Tests](../tests/test_py046.py)
 - [PY-047 — Typed-Failure Short-Circuit Pipeline](03-functional/PY-047.en.md) · [FA](03-functional/PY-047.fa.md) · [RU](03-functional/PY-047.ru.md) · [Code](../solutions/PY_047/solution.py) · [Tests](../tests/test_py047.py)
 - [PY-048 — Streaming Groupby for Non-Contiguous Keys](03-functional/PY-048.en.md) · [FA](03-functional/PY-048.fa.md) · [RU](03-functional/PY-048.ru.md) · [Code](../solutions/PY_048/solution.py) · [Tests](../tests/test_py048.py)
+
+
+## PY-059–PY-063 — Concurrency Engineering
+
+- [PY-059 — Cancellation-Safe Async Resource Pool](05-concurrency/PY-059.en.md) · [FA](05-concurrency/PY-059.fa.md) · [RU](05-concurrency/PY-059.ru.md) · [Code](../solutions/py059_063.py) · [Tests](../tests/test_py059_063.py) — Expert
+- [PY-060 — Wait-for Graph Deadlock Detector](05-concurrency/PY-060.en.md) · [FA](05-concurrency/PY-060.fa.md) · [RU](05-concurrency/PY-060.ru.md) · [Code](../solutions/py059_063.py) · [Tests](../tests/test_py059_063.py) — Research
+- [PY-061 — Token Bucket with an Injected Monotonic Clock](05-concurrency/PY-061.en.md) · [FA](05-concurrency/PY-061.fa.md) · [RU](05-concurrency/PY-061.ru.md) · [Code](../solutions/py059_063.py) · [Tests](../tests/test_py059_063.py) — Advanced
+- [PY-062 — Per-Key Lock Map with Safe Eviction](05-concurrency/PY-062.en.md) · [FA](05-concurrency/PY-062.fa.md) · [RU](05-concurrency/PY-062.ru.md) · [Code](../solutions/py059_063.py) · [Tests](../tests/test_py059_063.py) — Master
+- [PY-063 — Deterministic Work-Stealing Scheduler Simulator](05-concurrency/PY-063.en.md) · [FA](05-concurrency/PY-063.fa.md) · [RU](05-concurrency/PY-063.ru.md) · [Code](../solutions/py059_063.py) · [Tests](../tests/test_py059_063.py) — Research

@@ -12,7 +12,7 @@
 
 | شاخص | وضعیت فعلی |
 |---|---:|
-| تمرین‌های دارای راهنمای سه‌زبانه، کد و تست (CI دسته جدید در انتظار) | **۳۸** |
+| تمرین‌های دارای راهنمای سه‌زبانه، کد و تست (CI دسته جدید در انتظار) | **۴۳** |
 | پیاده‌سازی‌های جدید با تست موفق و بررسی نهایی Ruff در انتظار (PY-034 تا PY-043) | **۱۰** |
 | تعداد تست‌های موفق در آخرین اجرای pytest | **۲۰۹** |
 | صورت‌مسئله‌های بانک تمرین (PY-024 تا PY-123) | **۱۰۰** |
@@ -36,7 +36,7 @@
 
 ## وضعیت انتشار
 
-**۳۸ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده دارای راهنمای سه‌زبانه، پیاده‌سازی و تست هستند؛ نتیجه CI دسته جدید در انتظار است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است. آخرین اجرای کامل pytest شامل **۲۰۹ تست موفق** بوده است. پس از اجرای تست‌ها، Ruff یک ایراد فاصله‌گذاری Import در `solutions/PY_047/solution.py` گزارش کرد که در Commit `cf1fed7` اصلاح شد؛ اجرای تازه CI برای این اصلاح هنوز مشاهده نشده است.
+**۴۳ تمرین از ۳۰۰ تمرین برنامه‌ریزی‌شده دارای راهنمای سه‌زبانه، پیاده‌سازی و تست هستند؛ نتیجه CI دسته جدید در انتظار است.** یک تمرین زمانی در آمار انتشار حساب می‌شود که صورت مسئله، پیاده‌سازی و تست آن هر سه در مخزن موجود باشند. [فهرست تمرین‌ها](challenges/README.md) مرجع تعداد منتشرشده است. آخرین اجرای کامل pytest شامل **۲۰۹ تست موفق** بوده است. پس از اجرای تست‌ها، Ruff یک ایراد فاصله‌گذاری Import در `solutions/PY_047/solution.py` گزارش کرد که در Commit `cf1fed7` اصلاح شد؛ اجرای تازه CI برای این اصلاح هنوز مشاهده نشده است.
 
 ## سرفصل‌ها
 
@@ -166,3 +166,14 @@ pytest تست‌ها را اجرا می‌کند، pytest-asyncio برای تس�
 - [PY-046 — ترکیب‌گر تلاش مجدد با ساعت و جیتر تزریق‌شده](challenges/03-functional/PY-046.fa.md) · [English](challenges/03-functional/PY-046.en.md) · [Русский](challenges/03-functional/PY-046.ru.md) · [کد](solutions/PY_046/solution.py) · [تست](tests/test_py046.py)
 - [PY-047 — خط لوله کوتاه‌مدار با شکست نوع‌دار](challenges/03-functional/PY-047.fa.md) · [English](challenges/03-functional/PY-047.en.md) · [Русский](challenges/03-functional/PY-047.ru.md) · [کد](solutions/PY_047/solution.py) · [تست](tests/test_py047.py)
 - [PY-048 — گروه‌بندی جریانی برای کلیدهای غیرپیوسته](challenges/03-functional/PY-048.fa.md) · [English](challenges/03-functional/PY-048.en.md) · [Русский](challenges/03-functional/PY-048.ru.md) · [کد](solutions/PY_048/solution.py) · [تست](tests/test_py048.py)
+
+
+## PY-059–PY-063 — مهندسی هم‌زمانی
+
+- [PY-059 — استخر منابع ناهمگام ایمن در برابر لغو](challenges/05-concurrency/PY-059.fa.md) · [EN](challenges/05-concurrency/PY-059.en.md) · [FA](challenges/05-concurrency/PY-059.fa.md) · [RU](challenges/05-concurrency/PY-059.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Expert
+- [PY-060 — آشکارساز بن‌بست مبتنی بر گراف انتظار](challenges/05-concurrency/PY-060.fa.md) · [EN](challenges/05-concurrency/PY-060.en.md) · [FA](challenges/05-concurrency/PY-060.fa.md) · [RU](challenges/05-concurrency/PY-060.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+- [PY-061 — محدودکننده Token Bucket با ساعت یکنواخت تزریقی](challenges/05-concurrency/PY-061.fa.md) · [EN](challenges/05-concurrency/PY-061.en.md) · [FA](challenges/05-concurrency/PY-061.fa.md) · [RU](challenges/05-concurrency/PY-061.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Advanced
+- [PY-062 — نگاشت قفل مستقل برای هر کلید با حذف ایمن](challenges/05-concurrency/PY-062.fa.md) · [EN](challenges/05-concurrency/PY-062.en.md) · [FA](challenges/05-concurrency/PY-062.fa.md) · [RU](challenges/05-concurrency/PY-062.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Master
+- [PY-063 — شبیه‌ساز قطعی زمان‌بند Work-Stealing](challenges/05-concurrency/PY-063.fa.md) · [EN](challenges/05-concurrency/PY-063.en.md) · [FA](challenges/05-concurrency/PY-063.fa.md) · [RU](challenges/05-concurrency/PY-063.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+
+تعداد راهنماها، پیاده‌سازی‌ها و تست‌های Commit‌شده: **۴۳ از ۳۰۰**. CI جداگانه بررسی می‌شود.

@@ -12,7 +12,7 @@ The point is to understand the engineering decisions behind the code—not just 
 
 | Metric | Current status |
 |---|---:|
-| Fully completed challenges (guides, implementation and tests committed; CI pending) | **38** |
+| Fully completed challenges (guides, implementation and tests committed; CI pending) | **43** |
 | New implementations with passing pytest, final lint check pending (PY-034–PY-043) | **10** |
 | Test cases passed in latest pytest run | **209** |
 | Additional exercise briefs (PY-024–PY-123) | **100** |
@@ -36,7 +36,7 @@ If you teach Python, you can give students the problem statement first and keep 
 
 ## Publication status
 
-**38 of 300 planned challenges have complete guides, reference implementations and tests committed; the latest batch's CI is pending.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The latest full pytest run collected 209 tests and all passed. Ruff then reported one import-spacing issue in `solutions/PY_047/solution.py`; that issue was corrected in commit `cf1fed7`. A fresh CI run for that correction has not yet been observed.
+**43 of 300 planned challenges have complete guides, reference implementations and tests committed; the latest batch's CI is pending.** A challenge is counted only when its statement, implementation, and tests are all present. The [catalog](challenges/README.md) is the source of truth for the current count. The latest full pytest run collected 209 tests and all passed. Ruff then reported one import-spacing issue in `solutions/PY_047/solution.py`; that issue was corrected in commit `cf1fed7`. A fresh CI run for that correction has not yet been observed.
 
 ## Curriculum
 
@@ -158,3 +158,14 @@ MIT License.
 - [PY-046 — Retry Combinator with Injected Clock and Jitter](challenges/03-functional/PY-046.en.md) · [FA](challenges/03-functional/PY-046.fa.md) · [RU](challenges/03-functional/PY-046.ru.md) · [Code](solutions/PY_046/solution.py) · [Tests](tests/test_py046.py)
 - [PY-047 — Typed-Failure Short-Circuit Pipeline](challenges/03-functional/PY-047.en.md) · [FA](challenges/03-functional/PY-047.fa.md) · [RU](challenges/03-functional/PY-047.ru.md) · [Code](solutions/PY_047/solution.py) · [Tests](tests/test_py047.py)
 - [PY-048 — Streaming Groupby for Non-Contiguous Keys](challenges/03-functional/PY-048.en.md) · [FA](challenges/03-functional/PY-048.fa.md) · [RU](challenges/03-functional/PY-048.ru.md) · [Code](solutions/PY_048/solution.py) · [Tests](tests/test_py048.py)
+
+
+## PY-059–PY-063 — Concurrency Engineering
+
+- [PY-059 — Cancellation-Safe Async Resource Pool](challenges/05-concurrency/PY-059.en.md) · [EN](challenges/05-concurrency/PY-059.en.md) · [FA](challenges/05-concurrency/PY-059.fa.md) · [RU](challenges/05-concurrency/PY-059.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Expert
+- [PY-060 — Wait-for Graph Deadlock Detector](challenges/05-concurrency/PY-060.en.md) · [EN](challenges/05-concurrency/PY-060.en.md) · [FA](challenges/05-concurrency/PY-060.fa.md) · [RU](challenges/05-concurrency/PY-060.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+- [PY-061 — Token Bucket with an Injected Monotonic Clock](challenges/05-concurrency/PY-061.en.md) · [EN](challenges/05-concurrency/PY-061.en.md) · [FA](challenges/05-concurrency/PY-061.fa.md) · [RU](challenges/05-concurrency/PY-061.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Advanced
+- [PY-062 — Per-Key Lock Map with Safe Eviction](challenges/05-concurrency/PY-062.en.md) · [EN](challenges/05-concurrency/PY-062.en.md) · [FA](challenges/05-concurrency/PY-062.fa.md) · [RU](challenges/05-concurrency/PY-062.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Master
+- [PY-063 — Deterministic Work-Stealing Scheduler Simulator](challenges/05-concurrency/PY-063.en.md) · [EN](challenges/05-concurrency/PY-063.en.md) · [FA](challenges/05-concurrency/PY-063.fa.md) · [RU](challenges/05-concurrency/PY-063.ru.md) · [Code](solutions/py059_063.py) · [Tests](tests/test_py059_063.py) — Research
+
+Committed guides, implementations and tests: **43 of 300**. CI is checked separately.
